@@ -25,6 +25,14 @@
 
 export const posts: Post[] = [
   {
+    title: "C++ std::expected 用法入門",
+    date: "2026-11-30",
+    summary: "用字串轉整數的小例子，比較失敗回傳 -1、optional 與 expected，看看怎麼取成功值和錯誤原因。",
+    tags: ["C++"],
+    tagStyle: "text-primary",
+    href: "/blog/cpp-expected",
+  },
+  {
     title: "用 AI 剪新加坡旅行 Vlog",
     date: "2026-10-18",
     summary: "準備好照片和影片，讓 Claude、Codex 整理單場精華與整週旅行。記錄選段、補字卡、調整聲音，以及看完初版後怎麼修改。",
