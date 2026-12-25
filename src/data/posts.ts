@@ -25,6 +25,14 @@
 
 export const posts: Post[] = [
   {
+    title: "2026 偶像現場回顧",
+    date: "2026-12-26",
+    summary: "今年跑得比去年還多，七月還意外入坑 SWEET STEADY，年底已經在跟著跑冬巡了。",
+    tags: ["Life", "Idol"],
+    tagStyle: "text-accent",
+    href: "/blog/idol-2026",
+  },
+  {
     title: "C++ std::expected 用法入門",
     date: "2026-11-30",
     summary: "用字串轉整數的小例子，比較失敗回傳 -1、optional 與 expected，看看怎麼取成功值和錯誤原因。",
