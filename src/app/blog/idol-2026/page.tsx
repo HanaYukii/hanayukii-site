@@ -65,6 +65,19 @@ export default function Idol2026() {
       <FadeIn>
         <ArticleHeader href={href} />
         <div className="space-y-4">
+          <figure>
+            <a href="/media/idol-2026/live-list.png?v=2" target="_blank" rel="noopener noreferrer" className="block cursor-zoom-in">
+              <Image
+                src="/media/idol-2026/live-list.png?v=2"
+                width={2160}
+                height={3000}
+                unoptimized
+                className="h-auto w-full rounded-xl"
+                alt="2026 參戰清單，共 34 天、36 場活動。蝦中 12 次、SWEET STEADY 11 次、高嶺のなでしこ 8 次、ukka 3 次、超心宣 2 次。點開原圖"
+              />
+            </a>
+            <figcaption className="mt-2 text-center text-sm opacity-80">含特典會和場外參與，同團一天算一次。點圖可放大。</figcaption>
+          </figure>
           <p>去年底還在想，不確定今年還能不能跑這麼多場。剛剛看了一下 Eventernote，去年 19 場，今年已經登錄了 34 場，應該還有幾場沒登到。</p>
           <Image src="/media/idol-2026/eventernote.png?v=34" alt="Eventernote 每月參戰紀錄，2026 年 34 場、2025 年 19 場" width={750} height={302} unoptimized className="mx-auto h-auto w-full max-w-lg rounded-lg" />
           <p>今年依然看了很多星塵系的現場，不過應該也是入坑日偶以來，聽最多不同團的一年。終於初見超心宣跟果汁，也開始聽了好多 KAWAII LAB. 的歌，意外入坑了 SWEET STEADY。</p>
@@ -90,7 +103,7 @@ export default function Idol2026() {
       </FadeIn>
 
       <FadeIn>
-        <Heading id="live-0506" date="05/06">高嶺のなでしこ 巡迴最終場 @ 東京国際フォーラム</Heading>
+        <Heading id="live-0506" date="05/06">高嶺のなでしこ 巡迴最終場 @ 東京国際フォーラム ホールA</Heading>
         <div className="space-y-4">
           <p>整體來說是場蠻好的 Live，不過這次巡迴也確實覺得營運有點不用心。各場歌單幾乎沒什麼換，本來想說至少最終場會有點不一樣，結果也沒什麼特別的。</p>
           <p>看到一半發生大危機，手機不見了！攝可沒拍到，整個下半場都在擔心手機到底掉到哪去了。還好散場後有找到。</p>
@@ -101,7 +114,7 @@ export default function Idol2026() {
       </FadeIn>
 
       <FadeIn>
-        <Heading id="live-0509" date="05/09">ukka @ 名古屋</Heading>
+        <Heading id="live-0509" date="05/09">ukka「Spread Your WINGS」@ Lives NAGOYA</Heading>
         <div className="space-y-4">
           <p>ukka 初見，會場就在樂高樂園旁邊。這天歌單裡熟的歌其實沒幾首，不過難得有機會跟りな拍 2S，蠻開心的。拍照的時候還跟她說，前幾天我們去看了同一場高貓！</p>
         </div>
@@ -157,7 +170,7 @@ export default function Idol2026() {
       </FadeIn>
 
       <FadeIn>
-        <Heading id="live-0710" date="07/10">KAWAII LAB. SESSION SUMMER @ 代々木第一体育館</Heading>
+        <Heading id="live-0710" date="07/10">KAWAII LAB. SESSION SUMMER @ 国立代々木競技場 第一体育館</Heading>
         <div className="space-y-4">
           <p>說起來，跟おゆい的緣分也是從〈えびチリ〉開始的。六月〈えびチリ、はじめました〉剛出 TikTok 音源的時候，就看到心菜、えま跟 SS 合拍的<a className="prose-link" href="https://www.youtube.com/shorts/jwyAxMRogbI">〈えびチリ〉</a>跟<a className="prose-link" href="https://www.youtube.com/shorts/riYS4Tc8TnQ">〈SWEET STEP〉</a>。現在回頭看才覺得好巧，當時一起拍的剛好就是音井結衣跟塩川莉世。結衣另外拍了一支<a className="prose-link" href="https://www.tiktok.com/@otoi_yui_19/video/7655183336570162439">單人版的〈えびチリ〉</a>，還說因為很喜歡吃蝦，所以エビチリ跟エビマヨ都喜歡。</p>
           <p>那陣子被各種版本的〈SWEET STEP〉洗腦，加上結衣真的好可愛，就這樣陸陸續續看了好多 SS 的影片。很喜歡 <a className="prose-link" href="https://www.youtube.com/watch?v=SzLi_CS4hkA">THE FIRST TAKE 版</a>，也很喜歡<a className="prose-link" href="https://www.youtube.com/watch?v=7xITgTpJ4hM">成員自己打 call 的那支影片</a>，大家都超可愛。</p>
@@ -178,7 +191,7 @@ export default function Idol2026() {
       </FadeIn>
 
       <FadeIn>
-        <Heading id="live-0731" date="07/31–08/02">TOKYO IDOL FESTIVAL 2026 @ お台場</Heading>
+        <Heading id="live-0731" date="07/31–08/02">TOKYO IDOL FESTIVAL 2026 @ お台場・青海特設会場</Heading>
         <div className="space-y-4">
           <p>第一次參加 TIF。會挑第一天去，主要是因為 HOT STAGE 從蝦中開始，一路接著 CUTIE STREET、SWEET STEADY，剛好又是超心宣壓軸。這個組合實在太完美了。</p>
           <h3 className="pt-4 text-xl font-bold text-warm">DAY 1｜白天</h3>
@@ -222,7 +235,7 @@ export default function Idol2026() {
       </FadeIn>
 
       <FadeIn>
-        <Heading id="live-0808" date="08/08–09">FAMIEN 2026 @ 山中湖</Heading>
+        <Heading id="live-0808" date="08/08–09">FAMIEN 2026 @ 山中湖交流プラザきらら シアターひびき</Heading>
         <div className="space-y-4">
           <p>第三年來山中湖遠足了。每年來都覺得，<a className="prose-link" href="https://www.youtube.com/watch?v=93NffbiGOGk">FAMIEN</a> 果然還是最能代表蝦中的招牌場，也是一年裡最好玩的一場。</p>
           <p>第一天天氣超好，位置剛好在中間走道第一排，離小舞台也超近。還跟同伴一起被轉播鏡頭拍了個大特寫。這次的新歌〈スーパーブルー〉好喜歡！現場還公布了跟太鼓的合作，可惜明年的大學藝會剛好撞到過年。</p>
@@ -246,7 +259,7 @@ export default function Idol2026() {
       </FadeIn>
 
       <FadeIn>
-        <Heading id="live-0822" date="08/22">超ときめき♡宣伝部 @ SGCホール有明</Heading>
+        <Heading id="live-0822" date="08/22">超ときめき♡宣伝部 きみのハートにロックオンTOUR 2026 東京② @ SGCホール有明</Heading>
         <div className="space-y-4">
           <p>第一次看超心宣的專場，整場大部分的歌都認識，喜歡的歌也蠻多的。只是開始認真聽她們的時間還不長，還少了點一路聽下來累積的感情。</p>
           <p>這天坐在 SGC 四樓，拍到不少可愛的仁香。她看到人家手機背面放著一張她不認識的偶像照片，氣噗噗地問「這是誰？」這幕也剛好被我拍到了😂</p>
@@ -334,7 +347,7 @@ export default function Idol2026() {
       </FadeIn>
 
       <FadeIn>
-        <Heading id="live-1203" date="12/03">SWEET STEADY 冬巡 Snow Sparkle 大阪場 @ フェニーチェ堺</Heading>
+        <Heading id="live-1203" date="12/03">SWEET STEADY 冬巡 Snow Sparkle 大阪場 @ フェニーチェ堺 大ホール</Heading>
         <div className="space-y-4">
           <p>今年第二次衝東名阪了！五月是從東京一路往大阪跑，這次剛好反過來，從大阪開始，再去名古屋、東京。</p>
           <p>冬天的場真的蠻好玩的！〈Snow Sparkle〉也是一首超美的冬季曲。舞台就以歌詞裡的水晶球為主題，這次的冬衣裝也超可愛！</p>
@@ -344,7 +357,7 @@ export default function Idol2026() {
       </FadeIn>
 
       <FadeIn>
-        <Heading id="live-1206" date="12/06">SWEET STEADY 冬巡 Snow Sparkle 愛知場 @ Niterra日本特殊陶業市民会館</Heading>
+        <Heading id="live-1206" date="12/06">SWEET STEADY 冬巡 Snow Sparkle 愛知場 @ Niterra日本特殊陶業市民会館 フォレストホール</Heading>
         <div className="space-y-4">
           <p>結衣回到家鄉愛知，還綁了雙馬尾。這場的位置比大阪近，〈ちょーだいHAPPY！〉幾乎整首都拍成了<a className="prose-link" href="https://www.youtube.com/watch?v=CKB9aaZk3d0">おゆい推しカメラ</a>，拍得蠻清楚的。</p>
           <p>回來也剪了好多可愛的片段，特別喜歡她蹦蹦跳跳下階梯、一路跑到舞台邊那段，雙馬尾跟著一甩一甩的，真的好像小動物🐹</p>
@@ -392,39 +405,23 @@ export default function Idol2026() {
         <Heading id="year-end">寫在年底</Heading>
         <div className="space-y-4">
           <p>算了一下，今年看最多次的還是蝦中，七月才初見的 SS 居然只差一次！</p>
-          <figure>
-            <a href="/media/idol-2026/live-list.png" target="_blank" rel="noopener noreferrer" className="block cursor-zoom-in">
-              <Image
-                src="/media/idol-2026/live-list.png"
-                width={2160}
-                height={3000}
-                unoptimized
-                className="h-auto w-full rounded-xl"
-                alt="2026 參戰清單，共 34 天、36 場活動。蝦中 12 次、SWEET STEADY 11 次、高嶺のなでしこ 8 次、ukka 3 次、超心宣 2 次。點開原圖"
-              />
-            </a>
-            <figcaption className="mt-2 text-center text-sm opacity-80">含特典會和場外參與，同團一天算一次。點圖可放大。</figcaption>
-          </figure>
-          <details>
-            <summary className="cursor-pointer text-sm text-warm">對照去年和今年的參戰次數</summary>
-            <div className="overflow-hidden rounded-xl border border-border/50">
-              <table className="w-full table-fixed text-center text-sm tabular-nums">
-                <caption className="sr-only">兩年回顧中今年最常看的三團，按參加活動的天數統計</caption>
-                <thead className="bg-accent/10 text-warm">
-                  <tr>{["年份", "🦐 蝦中", "💐 SS", "🐈 高貓"].map(label => <th key={label} scope="col" className="py-2 font-medium">{label}</th>)}</tr>
-                </thead>
-                <tbody>
-                  {[[2025, 11, 0, 4], [2026, 12, 11, 8]].map(([year, ...counts]) => (
-                    <tr key={year} className="border-t border-border/50">
-                      <th scope="row" className="py-2 font-medium">{year}</th>
-                      {counts.map((count, i) => <td key={i}>{count}</td>)}
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-              <div className="border-t border-border/50 px-3 py-2 text-xs leading-relaxed opacity-80">照兩年回顧算，同團一天算一次，含拼盤、生誕祭和特典會。</div>
-            </div>
-          </details>
+          <div className="overflow-hidden rounded-xl border border-border/50">
+            <table className="w-full table-fixed text-center text-sm tabular-nums">
+              <caption className="sr-only">兩年回顧中今年最常看的三團，按參加活動的天數統計</caption>
+              <thead className="bg-accent/10 text-warm">
+                <tr>{["年份", "🦐 蝦中", "💐 SS", "🐈 高貓"].map(label => <th key={label} scope="col" className="py-2 font-medium">{label}</th>)}</tr>
+              </thead>
+              <tbody>
+                {[[2025, 11, 0, 4], [2026, 12, 11, 8]].map(([year, ...counts]) => (
+                  <tr key={year} className="border-t border-border/50">
+                    <th scope="row" className="py-2 font-medium">{year}</th>
+                    {counts.map((count, i) => <td key={i}>{count}</td>)}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+            <div className="border-t border-border/50 px-3 py-2 text-xs leading-relaxed opacity-80">照兩年回顧算，同團一天算一次，含拼盤、生誕祭和特典會。</div>
+          </div>
           <p>寫這篇的時候，又一路回顧了今年好多精彩的回憶。</p>
           <p>今年做影片也做得蠻開心的，主要都在 B 站投稿，翻歌詞、做歌割、幫各種後台影片上字幕，也開始經營 TikTok，剪了不少自己拍的現場片段。還拿 AI 玩了一些偶像素材，沒想到追偶像也有機會做出一些自己的作品。</p>
           <p>明年應該還是要稍微減量一下。目前的計畫是一月結衣生誕、三月 SS 武道館，夏天想去 TIF、FAMIEN 跟 LuckyFes。</p>
