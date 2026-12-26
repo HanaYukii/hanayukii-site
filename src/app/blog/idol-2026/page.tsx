@@ -65,8 +65,8 @@ export default function Idol2026() {
       <FadeIn>
         <ArticleHeader href={href} />
         <div className="space-y-4">
-          <p>去年底還在想，不確定今年還能不能跑這麼多場。剛剛看了一下 Eventernote，去年 19 場，今年已經登錄了 33 場，應該還有幾場沒登到。</p>
-          <Image src="/media/idol-2026/eventernote.png" alt="Eventernote 每月參戰紀錄，2026 年 33 場、2025 年 19 場" width={768} height={312} unoptimized className="mx-auto h-auto w-full max-w-lg rounded-lg" />
+          <p>去年底還在想，不確定今年還能不能跑這麼多場。剛剛看了一下 Eventernote，去年 19 場，今年已經登錄了 34 場，應該還有幾場沒登到。</p>
+          <Image src="/media/idol-2026/eventernote.png?v=34" alt="Eventernote 每月參戰紀錄，2026 年 34 場、2025 年 19 場" width={750} height={302} unoptimized className="mx-auto h-auto w-full max-w-lg rounded-lg" />
           <p>今年依然看了很多星塵系的現場，不過應該也是入坑日偶以來，聽最多不同團的一年。終於初見超心宣跟果汁，也開始聽了好多 KAWAII LAB. 的歌，意外入坑了 SWEET STEADY。</p>
           <p>一樣趁著年底來回顧一下今年的偶像現場！</p>
         </div>
