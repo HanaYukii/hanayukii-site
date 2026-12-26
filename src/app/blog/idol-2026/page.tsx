@@ -30,6 +30,33 @@ function Heading({ date, children, id }: { date?: string; children: React.ReactN
   );
 }
 
+function Attendance({ title, labels, rows }: {
+  title: string;
+  labels: string[];
+  rows: [string, string, React.ReactNode][];
+}) {
+  const grid = "grid-cols-[auto_1fr] sm:grid-cols-[7rem_13rem_1fr] gap-x-3 gap-y-1 px-3 py-3";
+  return (
+    <section className="mt-6">
+      <h4 className="mb-3 font-bold text-warm">{title}</h4>
+      <div className="overflow-hidden rounded-xl border border-border/50 text-sm leading-relaxed">
+        <div className={grid + " hidden bg-accent/10 font-medium sm:grid"}>
+          {labels.map(label => <span key={label}>{label}</span>)}
+        </div>
+        <ul className="divide-y divide-border/40">
+          {rows.map(([date, name, detail]) => (
+            <li className={"grid " + grid} key={date + name}>
+              <span className="text-accent">{date}</span>
+              <span className="font-medium text-warm [text-wrap:balance]">{name}</span>
+              <span className="col-span-2 sm:col-span-1">{detail}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  );
+}
+
 export default function Idol2026() {
   return (
     <article className="prose-custom mx-auto max-w-3xl px-6 py-16">
@@ -117,7 +144,7 @@ export default function Idol2026() {
           <p>兩個禮拜前才在 Kanadevia Hall 看完 ukka，這個週末又來這裡<a className="prose-link" href="https://www.youtube.com/watch?v=W4nLBTphtZg">連看兩天蝦中</a>。兩天都有〈感情電車〉接〈ナガレボシ〉。</p>
           <p>這兩場還很幸運地碰上新曲〈えびチリ、はじめました〉的發表。印象很深的是，作曲陣容一出來，全場的歡呼聲超大。後來歌出了，果然沒讓大家失望。</p>
           <p>大阪場雖然沒去，不過看到<a className="prose-link" href="https://www.youtube.com/watch?v=biNFF8ZzaaI&amp;t=389s">ゆな要換成粉紅色</a>的消息，真的好替她開心。公布的瞬間全場一陣驚呼，那段影片看了好多次。除了想聽現場的〈えびチリ〉，這也是決定加跑立川最終場的原因。</p>
-          <p>六月在東京等到安可才看到莉子，到了立川，終於能從頭到尾看八個人一起唱跳，光是這件事就蠻感動的。沒想到立川之後，今年就再也沒有八個人一起唱完整場的演出了。</p>
+          <p>六月在東京等到安可才看到莉子，到了立川，終於能從頭到尾看八個人一起唱跳，光是這件事就蠻感動的。</p>
           <p>最終場那天，〈えびチリ、はじめました〉本篇才唱過，安可上來居然又唱了一次。</p>
           <p>最感動的還是えま跟ゆな向陪了她們快四年的<a className="prose-link" href="https://www.youtube.com/watch?v=1whlhFZ27Ag&amp;t=279s">ハニーオレンジ和ミルクティー色道別的那段</a>。ゆな講著講著就哭了，後面居然還接〈なないろ〉，真的太催淚了。</p>
           <p>最後用〈スターダストライト〉收尾。年初看完 Kアリーナ 還有點意猶未盡，追完春巡又有新歌可以聽，總算開始期待接下來的蝦中了。</p>
@@ -253,7 +280,7 @@ export default function Idol2026() {
       <FadeIn>
         <Heading id="live-1116" date="11/16">えびちゅう × SWEET STEADY @ Zepp Haneda</Heading>
         <div className="space-y-4">
-          <p>蝦中跟 SS 的對邦，對我來說真的是夢幻共演！可惜蝦中這天只有六個人，えま也沒辦法唱歌。回想起來，今年蝦中狀況好多，蠻不順的一年。</p>
+          <p>蝦中跟 SS 的對邦，對我來說真的是夢幻共演！可惜蝦中這天只有六個人，えま也沒辦法唱歌。今年下半年大家輪流身體不舒服，想看八個人到齊還真難。</p>
           <p>上個月一看到公布的陣容，就覺得這下只好再加一趟行程了。兩邊整團都好喜歡，看誰都覺得好可愛。難得還能同時穿兩團的衣服，SS 制服配 FAMIEN 球衣，還蠻有趣的。</p>
           <p>〈仮契約のシンデレラ〉開頭那段，ゆな一人分飾兩角，超可愛。SS 唱了<a className="prose-link" href="https://x.com/SWEET_STEADY/status/2122311105079103925">〈ラブリースマイリーベイビー〉</a>，蝦中唱了<a className="prose-link" href="https://www.instagram.com/reel/Dfzc26hT_tJ/">〈Call me,Tell me〉</a>。後來還看到兩團一起跳<a className="prose-link" href="https://www.youtube.com/watch?v=jlSodaUgEg8">〈SWEET STEP〉</a>跟<a className="prose-link" href="https://www.instagram.com/reel/DfzTZbKzmbZ/">〈Choose みー！〉</a>。</p>
           <p>莉世也有提到自己很早就有在看蝦中，去翻了一下 X，居然還找得到她 2015 年去 SSA 看蝦中的貼文！之前也跟安本合作過，現在又換成兩團一起辦對邦，這樣的緣分真的好棒。</p>
@@ -265,6 +292,40 @@ export default function Idol2026() {
         <div className="space-y-4">
           <p>放課後ロッケンロール第二天也來了，這天跟蝦中對邦的是カネヨリマサル。前一天跟 SS 對邦，感覺兩邊的粉絲人數蠻接近的，這天就明顯比較像蝦中的主場。平常幾乎都在看偶像，難得有機會看樂團的現場。</p>
           <p>主唱ちとせみな就是幫蝦中寫〈スーパーブルー〉的詞曲作者。很喜歡她的聲線，很特別又很好聽，短髮造型也好好看。這天還聽到了<a className="prose-link" href="https://www.youtube.com/watch?v=BHxMouiSh3w">〈スーパーブルー〉self cover 版</a>的初披露，後來也公布了發行消息。想想她們從在地組團開始，幾個人一起玩了這麼多年，一路走到現在，這樣的故事也蠻讓人喜歡的。</p>
+        </div>
+      </FadeIn>
+
+      <FadeIn>
+        <div id="ebichu-attendance" className="mt-10 scroll-mt-20">
+          <h3 className="mb-3 text-xl font-bold text-warm">2026 蝦中出席紀錄</h3>
+          <p>整理了一下才發現，今年居然解鎖了三次八人全程出演的稀有場景。</p>
+          <Attendance title="現場出席狀況（節選）" labels={["| --- | --- | --- |","| 1/12 | 新春大学芸会 Kアリーナ | ✅ 八人全程出演 |","| 4/18～5/23 | 春巡前六場、えびukka | 🩵 莉子缺席 |","| 6/6、7 | 春巡東京 | 🩵 莉子只參加安可 |","| 6/20 | ちゃやまちアイドルパーク | 🩵 莉子、🤍 和香缺席 |","| 7/4、5 | 春巡大阪 | 🩵 莉子從本篇中途加入 |","| 7/11、12 | 春巡立川 | ✅ 八人全程出演 |","| 7/26 | 六本木偶像祭 | ❤️ 心菜坐著演出 |","| 7/31、8/1、8/10 | TIF、KOIAI 對邦、LuckyFes | 🩵 莉子缺席 |","| 8/8、9 | FAMIEN | 🩵 莉子只參加安可 |","| 8/14、29 | SUMMER FES、@JAM | 🧡 えま前一場缺席，後一場只跳舞 |","| 10/11 | SOUND OF EBICHU 橫濱 | ✅ 八人全程出演 |","| 11/8 | SOUND OF EBICHU 神戶 | 🩵 莉子缺席 |","| 11/16、17 | 放課後 × SS、カネヨリマサル | 🩵 莉子、❤️ 心菜兩天都缺席 |"]} rows={[
+            ["1/12", "新春大学芸会 Kアリーナ", <>✅ 八人全程出演</>],
+            ["4/18～5/23", "春巡前六場、えびukka", <><span className="whitespace-nowrap">🩵 莉子</span>缺席</>],
+            ["6/6、7", "春巡東京", <><span className="whitespace-nowrap">🩵 莉子</span>只參加安可</>],
+            ["6/20", "ちゃやまちアイドルパーク", <><span className="whitespace-nowrap">🩵 莉子</span>、<span className="whitespace-nowrap">🤍 和香</span>缺席</>],
+            ["7/4、5", "春巡大阪", <><span className="whitespace-nowrap">🩵 莉子</span>從本篇中途加入</>],
+            ["7/11、12", "春巡立川", <>✅ 八人全程出演</>],
+            ["7/26", "六本木偶像祭", <><span className="whitespace-nowrap">❤️ 心菜</span>坐著演出</>],
+            ["7/31、8/1、8/10", "TIF、KOIAI 對邦、LuckyFes", <><span className="whitespace-nowrap">🩵 莉子</span>缺席</>],
+            ["8/8、9", "FAMIEN", <><span className="whitespace-nowrap">🩵 莉子</span>只參加安可</>],
+            ["8/14、29", "SUMMER FES、@JAM", <><span className="whitespace-nowrap">🧡 えま</span>前一場缺席，後一場只跳舞</>],
+            ["10/11", "SOUND OF EBICHU 橫濱", <>✅ 八人全程出演</>],
+            ["11/8", "SOUND OF EBICHU 神戶", <><span className="whitespace-nowrap">🩵 莉子</span>缺席</>],
+            ["11/16、17", "放課後 × SS、カネヨリマサル", <><span className="whitespace-nowrap">🩵 莉子</span>、<span className="whitespace-nowrap">❤️ 心菜</span>兩天都缺席</>],
+            ["12/26", "トンチキ☆クリスマス！", <>預定五人出演，<span className="whitespace-nowrap">🩵 莉子</span>、<span className="whitespace-nowrap">💚 柚乃</span>、<span className="whitespace-nowrap">🧡 えま</span>缺席</>],
+          ]} />
+          <Attendance title="成員狀況（點日期看官方公告）" labels={["| --- | --- | --- |","| 4 月 | 🩵 中山莉子 | [4/12](https://x.com/ebichu_staff/status/2043129528361668991) 起陸續缺席，[5/8](https://www.shiritsuebichu.jp/news/15939/) 宣布休養，[6/5](https://www.shiritsuebichu.jp/news/15989/) 宣布逐步復出 |","| 7 月 | ❤️ 桜木心菜 | [7/25](https://www.shiritsuebichu.jp/news/16075/) 腳傷，暫時避免劇烈運動 |","| 7 月 | 🩵 中山莉子 | [7/30](https://www.shiritsuebichu.jp/news/16078/) 身體不適，[8/7](https://www.shiritsuebichu.jp/news/16096/) 宣布縮短 FAMIEN 演出時間 |","| 8 月 | 🧡 桜井えま | [8/14](https://www.shiritsuebichu.jp/news/16111/) 身體不適，[8/29](https://x.com/ebichu_staff/status/2093488803109613666) 喉嚨發不出聲 |","| 11 月 | 🩵 中山莉子 | [11/8](https://www.shiritsuebichu.jp/news/16269/) 再度缺席，[11/14](https://www.shiritsuebichu.jp/news/16283/) 宣布暫停活動 |","| 11 月 | ❤️ 桜木心菜 | [11/15](https://www.shiritsuebichu.jp/news/16286/) 急性支氣管炎及支氣管氣喘，需休養 |","| 11 月 | 🧡 桜井えま | [11/17](https://www.shiritsuebichu.jp/news/16290/)、[11/21](https://www.shiritsuebichu.jp/news/16300/) 喉嚨不適，部分曲目只跳舞。[11/28](https://www.shiritsuebichu.jp/news/16309/) 公告 GIFT 只跳舞 |","| 12 月 | 💚 小久保柚乃 | [12/22](https://www.shiritsuebichu.jp/news/16347/) 確診流感 |"]} rows={[
+            ["4 月", "🩵 中山莉子", <><a className="prose-link whitespace-nowrap" href="https://x.com/ebichu_staff/status/2043129528361668991">4/12</a> 起陸續缺席，<a className="prose-link whitespace-nowrap" href="https://www.shiritsuebichu.jp/news/15939/">5/8</a> 宣布休養，<a className="prose-link whitespace-nowrap" href="https://www.shiritsuebichu.jp/news/15989/">6/5</a> 宣布逐步復出</>],
+            ["7 月", "❤️ 桜木心菜", <><a className="prose-link whitespace-nowrap" href="https://www.shiritsuebichu.jp/news/16075/">7/25</a> 腳傷，暫時避免劇烈運動</>],
+            ["7 月", "🩵 中山莉子", <><a className="prose-link whitespace-nowrap" href="https://www.shiritsuebichu.jp/news/16078/">7/30</a> 身體不適，<a className="prose-link whitespace-nowrap" href="https://www.shiritsuebichu.jp/news/16096/">8/7</a> 宣布縮短 FAMIEN 演出時間</>],
+            ["8 月", "🧡 桜井えま", <><a className="prose-link whitespace-nowrap" href="https://www.shiritsuebichu.jp/news/16111/">8/14</a> 身體不適，<a className="prose-link whitespace-nowrap" href="https://x.com/ebichu_staff/status/2093488803109613666">8/29</a> 喉嚨發不出聲</>],
+            ["11 月", "🩵 中山莉子", <><a className="prose-link whitespace-nowrap" href="https://www.shiritsuebichu.jp/news/16269/">11/8</a> 再度缺席，<a className="prose-link whitespace-nowrap" href="https://www.shiritsuebichu.jp/news/16283/">11/14</a> 宣布暫停活動</>],
+            ["11 月", "❤️ 桜木心菜", <><a className="prose-link whitespace-nowrap" href="https://www.shiritsuebichu.jp/news/16286/">11/15</a> 急性支氣管炎及支氣管氣喘，需休養</>],
+            ["11 月", "🧡 桜井えま", <><a className="prose-link whitespace-nowrap" href="https://www.shiritsuebichu.jp/news/16290/">11/17</a>、<a className="prose-link whitespace-nowrap" href="https://www.shiritsuebichu.jp/news/16300/">11/21</a> 喉嚨不適，部分曲目只跳舞。<a className="prose-link whitespace-nowrap" href="https://www.shiritsuebichu.jp/news/16309/">11/28</a> 公告 GIFT 只跳舞</>],
+            ["12 月", "💚 小久保柚乃", <><a className="prose-link whitespace-nowrap" href="https://www.shiritsuebichu.jp/news/16347/">12/22</a> 確診流感</>],
+            ["12 月", "🧡 桜井えま", <><a className="prose-link whitespace-nowrap" href="https://www.shiritsuebichu.jp/news/16350/">12/23</a> 確診流感</>],
+          ]} />
         </div>
       </FadeIn>
 
