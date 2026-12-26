@@ -7,7 +7,7 @@ import PostJsonLd from "@/components/PostJsonLd";
 import RelatedPosts from "@/components/RelatedPosts";
 
 const href = "/blog/idol-2026";
-const description = "今年跑得比去年還多，七月還意外入坑 SWEET STEADY，年底已經在跟著跑冬巡了。";
+const description = "今年依然看了很多星塵系的現場，不過應該也是入坑日偶以來，聽最多不同團的一年。";
 
 export const metadata: Metadata = articleMetadata(href, {
   title: "2026 偶像現場回顧 | 花雪 HanaYukii",
@@ -64,7 +64,9 @@ export default function Idol2026() {
       <FadeIn>
         <ArticleHeader href={href} />
         <div className="space-y-4">
-          <p>去年底還在想，換了工作以後不確定還能不能跑這麼多場。結果今年跑得比去年還多，七月還意外入坑 SWEET STEADY，年底已經在跟著跑冬巡了。</p>
+          <p>去年底還在想，不確定今年還能不能跑這麼多場，結果反而跑得比去年還多。</p>
+          <p>今年依然看了很多星塵系的現場，不過應該也是入坑日偶以來，聽最多不同團的一年。終於初見超心宣跟果汁，也開始聽了好多 KAWAII LAB. 的歌，意外入坑了 SWEET STEADY。</p>
+          <p>一樣趁著年底來回顧一下今年的偶像現場！</p>
         </div>
       </FadeIn>
 

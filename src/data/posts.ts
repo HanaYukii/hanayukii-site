@@ -27,7 +27,7 @@ export const posts: Post[] = [
   {
     title: "2026 偶像現場回顧",
     date: "2026-12-26",
-    summary: "今年跑得比去年還多，七月還意外入坑 SWEET STEADY，年底已經在跟著跑冬巡了。",
+    summary: "今年依然看了很多星塵系的現場，不過應該也是入坑日偶以來，聽最多不同團的一年。",
     tags: ["Life", "Idol"],
     tagStyle: "text-accent",
     href: "/blog/idol-2026",
