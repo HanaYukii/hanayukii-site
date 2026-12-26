@@ -32,7 +32,7 @@ function Heading({ date, children, id }: { date?: string; children: React.ReactN
 
 function Attendance({ title, labels, rows }: {
   title: string;
-  labels: string[];
+  labels: [string, string, string];
   rows: [string, string, React.ReactNode][];
 }) {
   const grid = "grid-cols-[auto_1fr] sm:grid-cols-[7rem_13rem_1fr] gap-x-3 gap-y-1 px-3 py-3";
@@ -299,7 +299,7 @@ export default function Idol2026() {
         <div id="ebichu-attendance" className="mt-10 scroll-mt-20">
           <h3 className="mb-3 text-xl font-bold text-warm">2026 蝦中出席紀錄</h3>
           <p>整理了一下才發現，今年居然解鎖了三次八人全程出演的稀有場景。</p>
-          <Attendance title="現場出席狀況（節選）" labels={["| --- | --- | --- |","| 1/12 | 新春大学芸会 Kアリーナ | ✅ 八人全程出演 |","| 4/18～5/23 | 春巡前六場、えびukka | 🩵 莉子缺席 |","| 6/6、7 | 春巡東京 | 🩵 莉子只參加安可 |","| 6/20 | ちゃやまちアイドルパーク | 🩵 莉子、🤍 和香缺席 |","| 7/4、5 | 春巡大阪 | 🩵 莉子從本篇中途加入 |","| 7/11、12 | 春巡立川 | ✅ 八人全程出演 |","| 7/26 | 六本木偶像祭 | ❤️ 心菜坐著演出 |","| 7/31、8/1、8/10 | TIF、KOIAI 對邦、LuckyFes | 🩵 莉子缺席 |","| 8/8、9 | FAMIEN | 🩵 莉子只參加安可 |","| 8/14、29 | SUMMER FES、@JAM | 🧡 えま前一場缺席，後一場只跳舞 |","| 10/11 | SOUND OF EBICHU 橫濱 | ✅ 八人全程出演 |","| 11/8 | SOUND OF EBICHU 神戶 | 🩵 莉子缺席 |","| 11/16、17 | 放課後 × SS、カネヨリマサル | 🩵 莉子、❤️ 心菜兩天都缺席 |"]} rows={[
+          <Attendance title="現場出席狀況（節選）" labels={["日期","場次","出場狀況"]} rows={[
             ["1/12", "新春大学芸会 Kアリーナ", <>✅ 八人全程出演</>],
             ["4/18～5/23", "春巡前六場、えびukka", <><span className="whitespace-nowrap">🩵 莉子</span>缺席</>],
             ["6/6、7", "春巡東京", <><span className="whitespace-nowrap">🩵 莉子</span>只參加安可</>],
@@ -315,7 +315,7 @@ export default function Idol2026() {
             ["11/16、17", "放課後 × SS、カネヨリマサル", <><span className="whitespace-nowrap">🩵 莉子</span>、<span className="whitespace-nowrap">❤️ 心菜</span>兩天都缺席</>],
             ["12/26", "トンチキ☆クリスマス！", <>預定五人出演，<span className="whitespace-nowrap">🩵 莉子</span>、<span className="whitespace-nowrap">💚 柚乃</span>、<span className="whitespace-nowrap">🧡 えま</span>缺席</>],
           ]} />
-          <Attendance title="成員狀況（點日期看官方公告）" labels={["| --- | --- | --- |","| 4 月 | 🩵 中山莉子 | [4/12](https://x.com/ebichu_staff/status/2043129528361668991) 起陸續缺席，[5/8](https://www.shiritsuebichu.jp/news/15939/) 宣布休養，[6/5](https://www.shiritsuebichu.jp/news/15989/) 宣布逐步復出 |","| 7 月 | ❤️ 桜木心菜 | [7/25](https://www.shiritsuebichu.jp/news/16075/) 腳傷，暫時避免劇烈運動 |","| 7 月 | 🩵 中山莉子 | [7/30](https://www.shiritsuebichu.jp/news/16078/) 身體不適，[8/7](https://www.shiritsuebichu.jp/news/16096/) 宣布縮短 FAMIEN 演出時間 |","| 8 月 | 🧡 桜井えま | [8/14](https://www.shiritsuebichu.jp/news/16111/) 身體不適，[8/29](https://x.com/ebichu_staff/status/2093488803109613666) 喉嚨發不出聲 |","| 11 月 | 🩵 中山莉子 | [11/8](https://www.shiritsuebichu.jp/news/16269/) 再度缺席，[11/14](https://www.shiritsuebichu.jp/news/16283/) 宣布暫停活動 |","| 11 月 | ❤️ 桜木心菜 | [11/15](https://www.shiritsuebichu.jp/news/16286/) 急性支氣管炎及支氣管氣喘，需休養 |","| 11 月 | 🧡 桜井えま | [11/17](https://www.shiritsuebichu.jp/news/16290/)、[11/21](https://www.shiritsuebichu.jp/news/16300/) 喉嚨不適，部分曲目只跳舞。[11/28](https://www.shiritsuebichu.jp/news/16309/) 公告 GIFT 只跳舞 |","| 12 月 | 💚 小久保柚乃 | [12/22](https://www.shiritsuebichu.jp/news/16347/) 確診流感 |"]} rows={[
+          <Attendance title="成員狀況（點日期看官方公告）" labels={["月份","成員","公告日期與狀況"]} rows={[
             ["4 月", "🩵 中山莉子", <><a className="prose-link whitespace-nowrap" href="https://x.com/ebichu_staff/status/2043129528361668991">4/12</a> 起陸續缺席，<a className="prose-link whitespace-nowrap" href="https://www.shiritsuebichu.jp/news/15939/">5/8</a> 宣布休養，<a className="prose-link whitespace-nowrap" href="https://www.shiritsuebichu.jp/news/15989/">6/5</a> 宣布逐步復出</>],
             ["7 月", "❤️ 桜木心菜", <><a className="prose-link whitespace-nowrap" href="https://www.shiritsuebichu.jp/news/16075/">7/25</a> 腳傷，暫時避免劇烈運動</>],
             ["7 月", "🩵 中山莉子", <><a className="prose-link whitespace-nowrap" href="https://www.shiritsuebichu.jp/news/16078/">7/30</a> 身體不適，<a className="prose-link whitespace-nowrap" href="https://www.shiritsuebichu.jp/news/16096/">8/7</a> 宣布縮短 FAMIEN 演出時間</>],
