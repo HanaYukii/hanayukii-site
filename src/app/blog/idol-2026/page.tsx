@@ -66,9 +66,9 @@ export default function Idol2026() {
         <ArticleHeader href={href} />
         <div className="space-y-4">
           <figure>
-            <a href="/media/idol-2026/live-list.png?v=2" target="_blank" rel="noopener noreferrer" className="block cursor-zoom-in">
+            <a href="/media/idol-2026/live-list.png?v=3" target="_blank" rel="noopener noreferrer" className="block cursor-zoom-in">
               <Image
-                src="/media/idol-2026/live-list.png?v=2"
+                src="/media/idol-2026/live-list.png?v=3"
                 width={2160}
                 height={3000}
                 unoptimized
@@ -86,7 +86,7 @@ export default function Idol2026() {
       </FadeIn>
 
       <FadeIn>
-        <Heading id="live-0112" date="01/12">えびちゅう 新春大学芸会 @ Kアリーナ横浜</Heading>
+        <Heading id="live-0112" date="01/12">私立恵比寿中学 新春大学芸会 @ Kアリーナ横浜</Heading>
         <div className="space-y-4">
           <p>雖然去年底有辦一系列 Road to Kアリーナ 的活動，不過印象中營運好像也沒很認真在催票。這場開在星期一，日本剛好放假，台灣倒是平日。當天看起來票房也普普通通。</p>
           <p>加上兩個禮拜前星塵才一口氣宣布三團要解散，那陣子對營運的信心真的掉了不少。去年 SSA 一開場就覺得有來真是太好了。可能也是那場太精彩了，這次看完總覺得沒有去年那麼用心。</p>
@@ -130,7 +130,7 @@ export default function Idol2026() {
       </FadeIn>
 
       <FadeIn>
-        <Heading id="live-0512" date="05/12">えびちゅう × ukka @ Zepp Haneda</Heading>
+        <Heading id="live-0512" date="05/12">私立恵比寿中学 × ukka @ Zepp Haneda</Heading>
         <div className="space-y-4">
           <p>可能去年えびシャチ實在太神了，加上蝦中跟 ukka 又是官方認定的姊妹團，本來還蠻期待這次えびukka會有什麼特別的合作。結果就是兩團各唱自己的 part、互相 cover，再一起合唱，算是蠻一般的對邦形式。</p>
           <p>以前就看過好幾次えま在 blog 寫跟りな出去吃飯。難得看到えま跟りな一起站在台上，光是看她們在那邊互動就覺得好可愛。</p>
@@ -156,7 +156,7 @@ export default function Idol2026() {
       </FadeIn>
 
       <FadeIn>
-        <Heading id="live-0606" date="06/06–07、07/11–12">えびちゅう Spring Tour「SuGuilty Train」@ Kanadevia Hall、立川ステージガーデン</Heading>
+        <Heading id="live-0606" date="06/06–07、07/11–12">私立恵比寿中学 Spring Tour「SuGuilty Train」@ Kanadevia Hall、立川ステージガーデン</Heading>
         <div className="space-y-4">
           <p>兩個禮拜前才在 Kanadevia Hall 看完 ukka，這個週末又來這裡<a className="prose-link" href="https://www.youtube.com/watch?v=W4nLBTphtZg">連看兩天蝦中</a>。兩天都有〈感情電車〉接〈ナガレボシ〉。</p>
           <p>這兩場還很幸運地碰上新曲〈えびチリ、はじめました〉的發表。印象很深的是，作曲陣容一出來，全場的歡呼聲超大。後來歌出了，果然沒讓大家失望。</p>
@@ -295,7 +295,7 @@ export default function Idol2026() {
       </FadeIn>
 
       <FadeIn>
-        <Heading id="live-1116" date="11/16">えびちゅう × SWEET STEADY @ Zepp Haneda</Heading>
+        <Heading id="live-1116" date="11/16">私立恵比寿中学 × SWEET STEADY @ Zepp Haneda</Heading>
         <div className="space-y-4">
           <p>蝦中跟 SS 的對邦，對我來說真的是夢幻共演！可惜蝦中這天只有六個人，えま也沒辦法唱歌。今年下半年大家輪流身體不舒服，想看八個人到齊還真難。</p>
           <p>上個月一看到公布的陣容，就覺得這下只好再加一趟行程了。兩邊整團都好喜歡，看誰都覺得好可愛。難得還能同時穿兩團的衣服，SS 制服配 FAMIEN 球衣，還蠻有趣的。</p>
@@ -305,7 +305,7 @@ export default function Idol2026() {
       </FadeIn>
 
       <FadeIn>
-        <Heading id="live-1117" date="11/17">えびちゅう × カネヨリマサル @ Zepp Haneda</Heading>
+        <Heading id="live-1117" date="11/17">私立恵比寿中学 × カネヨリマサル @ Zepp Haneda</Heading>
         <div className="space-y-4">
           <p>放課後ロッケンロール第二天也來了，這天跟蝦中對邦的是カネヨリマサル。前一天跟 SS 對邦，感覺兩邊的粉絲人數蠻接近的，這天就明顯比較像蝦中的主場。平常幾乎都在看偶像，難得有機會看樂團的現場。</p>
           <p>主唱ちとせみな就是幫蝦中寫〈スーパーブルー〉的詞曲作者。很喜歡她的聲線，很特別又很好聽，短髮造型也好好看。這天還聽到了<a className="prose-link" href="https://www.youtube.com/watch?v=BHxMouiSh3w">〈スーパーブルー〉self cover 版</a>的初披露，後來也公布了發行消息。想想她們從在地組團開始，幾個人一起玩了這麼多年，一路走到現在，這樣的故事也蠻讓人喜歡的。</p>
