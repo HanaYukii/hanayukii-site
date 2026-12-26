@@ -392,24 +392,40 @@ export default function Idol2026() {
         <Heading id="year-end">寫在年底</Heading>
         <div className="space-y-4">
           <p>算了一下，今年看最多次的還是蝦中，七月才初見的 SS 居然只差一次！</p>
-          <div className="overflow-hidden rounded-xl border border-border/50">
-            <table className="w-full table-fixed text-center text-sm tabular-nums">
-              <caption className="sr-only">兩年回顧中今年最常看的三團，按參加活動的天數統計</caption>
-              <thead className="bg-accent/10 text-warm">
-                <tr>{["年份", "🦐 蝦中", "💐 SS", "🐈 高貓"].map(label => <th key={label} scope="col" className="py-2 font-medium">{label}</th>)}</tr>
-              </thead>
-              <tbody>
-                {[[2025, 11, 0, 4], [2026, 12, 11, 8]].map(([year, ...counts]) => (
-                  <tr key={year} className="border-t border-border/50">
-                    <th scope="row" className="py-2 font-medium">{year}</th>
-                    {counts.map((count, i) => <td key={i}>{count}</td>)}
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-            <div className="border-t border-border/50 px-3 py-2 text-xs leading-relaxed opacity-80">照兩年回顧算，同團一天算一次，含拼盤、生誕祭和特典會。</div>
-          </div>
-          <p>整理這篇的時候，又想起第一次跟おゆい拍チェキ的時候，還有 FAMIEN 散場後沿著山中湖走回飯店，抬頭看到的滿天星星。</p>
+          <figure>
+            <a href="/media/idol-2026/live-list.png" target="_blank" rel="noopener noreferrer" className="block cursor-zoom-in">
+              <Image
+                src="/media/idol-2026/live-list.png"
+                width={2160}
+                height={3000}
+                unoptimized
+                className="h-auto w-full rounded-xl"
+                alt="2026 參戰清單，共 34 天、36 場活動。蝦中 12 次、SWEET STEADY 11 次、高嶺のなでしこ 8 次、ukka 3 次、超心宣 2 次。點開原圖"
+              />
+            </a>
+            <figcaption className="mt-2 text-center text-sm opacity-80">含特典會和場外參與，同團一天算一次。點圖可放大。</figcaption>
+          </figure>
+          <details>
+            <summary className="cursor-pointer text-sm text-warm">對照去年和今年的參戰次數</summary>
+            <div className="overflow-hidden rounded-xl border border-border/50">
+              <table className="w-full table-fixed text-center text-sm tabular-nums">
+                <caption className="sr-only">兩年回顧中今年最常看的三團，按參加活動的天數統計</caption>
+                <thead className="bg-accent/10 text-warm">
+                  <tr>{["年份", "🦐 蝦中", "💐 SS", "🐈 高貓"].map(label => <th key={label} scope="col" className="py-2 font-medium">{label}</th>)}</tr>
+                </thead>
+                <tbody>
+                  {[[2025, 11, 0, 4], [2026, 12, 11, 8]].map(([year, ...counts]) => (
+                    <tr key={year} className="border-t border-border/50">
+                      <th scope="row" className="py-2 font-medium">{year}</th>
+                      {counts.map((count, i) => <td key={i}>{count}</td>)}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+              <div className="border-t border-border/50 px-3 py-2 text-xs leading-relaxed opacity-80">照兩年回顧算，同團一天算一次，含拼盤、生誕祭和特典會。</div>
+            </div>
+          </details>
+          <p>寫這篇的時候，又一路回顧了今年好多精彩的回憶。</p>
           <p>今年做影片也做得蠻開心的，主要都在 B 站投稿，翻歌詞、做歌割、幫各種後台影片上字幕，也開始經營 TikTok，剪了不少自己拍的現場片段。還拿 AI 玩了一些偶像素材，沒想到追偶像也有機會做出一些自己的作品。</p>
           <p>明年應該還是要稍微減量一下。目前的計畫是一月結衣生誕、三月 SS 武道館，夏天想去 TIF、FAMIEN 跟 LuckyFes。</p>
         </div>
