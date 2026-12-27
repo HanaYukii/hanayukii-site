@@ -25,6 +25,14 @@
 
 export const posts: Post[] = [
   {
+    title: "2026，跟 AI 的年度回顧",
+    date: "2026-12-28",
+    summary: "同一句 prompt，Codex 記得字幕字體太醜，ChatGPT 記得牛肉湯有點甜。翻了一下今年的對話跟 Git 紀錄，也幫兩邊補點進度。",
+    tags: ["Life", "AI"],
+    tagStyle: "text-accent",
+    href: "/blog/ai-2026",
+  },
+  {
     title: "2026 偶像現場回顧",
     date: "2026-12-26",
     summary: "今年依然看了很多星塵系的現場，不過應該也是入坑日偶以來，聽最多不同團的一年。",
