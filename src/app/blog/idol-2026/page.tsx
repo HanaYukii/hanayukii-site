@@ -39,7 +39,7 @@ function Heading({ date, children, id }: { date?: string; children: React.ReactN
   return (
     <div className="mb-4 mt-12 scroll-mt-20 border-t border-border/30 pt-8" id={id}>
       {date && (
-        <span className="mb-2 inline-block tag text-xs font-medium text-accent">
+        <span className="mb-2 inline-block tag text-lg sm:text-xl font-semibold tabular-nums text-accent">
           {date}
         </span>
       )}
@@ -428,6 +428,9 @@ export default function Idol2026() {
         <div className="space-y-4">
           <p>放課後ロッケンロール第二天也來了，這天跟蝦中對邦的是カネヨリマサル。前一天跟 SS 對邦，感覺兩邊的粉絲人數蠻接近的，這天就明顯比較像蝦中的主場。平常幾乎都在看偶像，難得有機會看樂團的現場。</p>
           <p>主唱ちとせみな就是幫蝦中寫〈スーパーブルー〉的詞曲作者。很喜歡她的聲線，很特別又很好聽，短髮造型也好好看。這天還聽到了<a className="prose-link" href="https://www.youtube.com/watch?v=BHxMouiSh3w">〈スーパーブルー〉self cover 版</a>的初披露，後來也公布了發行消息。想想她們從在地組團開始，幾個人一起玩了這麼多年，一路走到現在，這樣的故事也蠻讓人喜歡的。</p>
+          <Photos items={[
+            ["11-17-625.webp", 1280, 960, "11 月 17 日散場時的 Zepp Haneda 招牌"],
+          ]} />
         </div>
       </FadeIn>
 
@@ -524,6 +527,7 @@ export default function Idol2026() {
           <p>第一次的ももクリ，比想像中還喜歡太多了。也很期待桃草從 19 週年邁向 20 週年的企劃，會再寫下什麼精彩的篇章。</p>
           <Photos items={[
             ["12-11-687.webp", 480, 360, "ももクリ會場入口的聖誕招牌"],
+            ["12-11-690.webp", 480, 360, "ももクリ開演前的舞台和螢幕"],
           ]} />
         </div>
       </FadeIn>
