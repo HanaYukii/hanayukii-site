@@ -22,11 +22,13 @@ export default function Ai2026() {
     <FadeIn><ArticleHeader href={href} /></FadeIn>
     <div className="space-y-4 leading-relaxed text-text-muted [&_p+p]:mt-4 [&_a]:text-primary [&_a]:underline [&_a]:underline-offset-4">
       <FadeIn>
+        <p>回頭看，2026 還真是泡在 AI 裡的一年。公司之前也用過 Cursor，現在工作上主要用 Claude，自己這邊 Codex 跟 Claude 兩個每月 200 美元的方案也都常駐了。</p>
+        <p>平常寫程式開著 Claude，下班回家開 Codex 剪影片，出門在外想問點什麼就拿手機開 ChatGPT。連去日本看演唱會，出發前查交通、散場後想用日文發個感想，到回飯店研究剛剛拍的影片可以剪哪幾段，一路都在跟 AI 聊。</p>
         <p>前幾天看到有人推薦在 Codex 試試看這個 prompt，剛好也快年底了，就跟著試了一下。</p>
         <blockquote className="my-6 border-l-2 border-primary pl-5 text-text">整理我這一年的對話，給我一個年度回顧。</blockquote>
         <p>結果 Codex 連之前嫌字幕字體太醜、叫它不要自己在文章裡加「（笑）」都記得。換去 ChatGPT 問，居然還記得煮牛肉湯第二次加了點醬油，覺得有點偏甜。</p>
         <p>看完兩篇其實都有點感動。平常問完就忘了的事情，現在回頭看，連當時在忙什麼都一起想起來了。</p>
-        <p>不過光看這兩篇，大概會以為今年花最多時間在做字幕跟打世紀帝國。公司主要的技術工作其實都在 Claude 那邊做，跟它倒是很少聊天。</p>
+        <p>不過光看這兩篇，大概會以為今年花最多時間在做字幕跟打世紀帝國。花最多時間一起工作的 Claude，除了技術問題以外，倒是很少跟它聊天。</p>
       </FadeIn>
       <FadeIn>
         <Heading id="work">今年都在跟 AI 做什麼</Heading>
@@ -83,6 +85,8 @@ export default function Ai2026() {
         <p>不過那天高貓的會場真的到處都聽得到中文，認識了不少同好，散場後的オフ会也很開心。剛好 ukka 的りな也有來看，三天後去名古屋跟她拍 2S，還跟她說前幾天我們去看了同一場高貓！</p>
         <p>整理到七月，為了搞清楚到底什麼時候開始聽 SWEET STEADY，又跟 AI 一起往前找。六月蝦中剛出〈えびチリ〉的時候，就看過心菜跟えま找她們<a href="https://www.youtube.com/shorts/jwyAxMRogbI">合拍的影片</a>。現在回去看才發現，當時一起拍的剛好就是後來最喜歡的結衣跟莉世。</p>
         <p>那陣子每天被〈SWEET STEP〉洗腦，八月已經坐在ぴあアリーナ MM 看她們第一次的 Arena 單獨公演了。最後<a href="https://www.youtube.com/watch?v=cxrVYbl1sPQ">宣布武道館</a>，台上哭成一團。翻到當天寫的感想，最後一句是「追兩個月就可以參與這麼多劇情，真的可以這麼幸福嗎😭」</p>
+        <p>到了十二月，連手機裡都多了一整首<a href="https://www.youtube.com/watch?v=CKB9aaZk3d0">おゆい推しカメラ</a>。冬巡愛知場剛好坐得比較近，這天又是結衣回家鄉，還綁了雙馬尾。開放拍攝的〈ちょーだいHAPPY！〉幾乎整首鏡頭都跟著她跑。</p>
+        <p>回去跟 Codex 挑片段，光是要在哪裡收尾就來回改了好幾次。想剪到結衣喊「いっせーの！」，看完第一版覺得差一點，再拉長一點，結果根本還要再唱一兩句才到。後來還跑去翻以前做的歌割，確認這句到底是不是她喊的。</p>
         <p>ChatGPT 還翻到之前回顧 TEAM SHACHI 名古屋城那場，當時說好冷，有去真是太好了。</p>
         <p>十二月去看帆華的活動，聽到她跟菜緒一起唱〈Chérie!〉，去年解散場沒聽到的小遺憾，居然在這裡補到了。當天晚上又跑去有明，第一次看ももクリ。十幾年前聽了不知道多少次的〈白い風〉跟〈今宵、ライブの下で〉，終於在現場聽到了，真的有種跨越時空的感動。</p>
         <p>後來請 AI 幫忙修稿，它覺得「跨越時空的感動」太像作文，建議刪掉。可是當天就真的是這種感覺啊。</p>
