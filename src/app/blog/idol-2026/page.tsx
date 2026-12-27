@@ -16,6 +16,25 @@ export const metadata: Metadata = articleMetadata(href, {
   openGraph: { title: "2026 偶像現場回顧", description, type: "article" },
 });
 
+function Photos({ items }: { items: [string, number, number, string][] }) {
+  return (
+    <div className="my-5 flex items-start gap-2 sm:gap-3">
+      {items.map(([name, width, height, alt]) => {
+        const src = `/media/idol-2026/photos/${name}`;
+        const ratio = width / height;
+        return (
+          <a key={name} href={src} target="_blank" rel="noopener noreferrer"
+             className="min-w-0 overflow-hidden rounded-lg"
+             style={{ flex: `${ratio} 1 0%`, maxWidth: Math.min(width, 320 * ratio) }}>
+            <Image src={src} width={width} height={height} alt={alt} unoptimized
+                   className="block h-auto w-full" />
+          </a>
+        );
+      })}
+    </div>
+  );
+}
+
 function Heading({ date, children, id }: { date?: string; children: React.ReactNode; id: string }) {
   return (
     <div className="mb-4 mt-12 scroll-mt-20 border-t border-border/30 pt-8" id={id}>
@@ -92,6 +111,10 @@ export default function Idol2026() {
           <p>加上兩個禮拜前星塵才一口氣宣布三團要解散，那陣子對營運的信心真的掉了不少。去年 SSA 一開場就覺得有來真是太好了。可能也是那場太精彩了，這次看完總覺得沒有去年那麼用心。</p>
           <p>歌單倒是蠻特別的，好多歌平常根本聽不到。不過這天唱的幾首冷門曲，剛好都不算是特別喜歡的歌。難得來這麼大的場地，還是想多聽幾首大家可以一起嗨的定番。</p>
           <p>但能聽到〈Lon de Don〉好開心！タイムカプセル的故事也很感動，希望大家真的有去埋。</p>
+          <Photos items={[
+            ["01-12-35.webp", 360, 480, "K Arena 前一起舉起手燈"],
+            ["01-12-38.webp", 960, 1280, "えま娃娃和橘色手燈"],
+          ]} />
         </div>
       </FadeIn>
 
@@ -99,6 +122,10 @@ export default function Idol2026() {
         <Heading id="live-0418" date="04/18–19">高嶺のなでしこ Live Tour – Bouquet of 9 Flowers – in Taipei @ MOONDOG</Heading>
         <div className="space-y-4">
           <p>看完高貓台北場，隔天在 TikTok 特典會第一次跟成員交流，跟すう和惠里沙拍了超可愛的短片。也是從這次開始經營 TikTok 的。</p>
+          <Photos items={[
+            ["04-18-58.webp", 960, 1280, "台北場的すう團扇"],
+            ["04-18-78.webp", 960, 1280, "散場後的團扇跟手燈"],
+          ]} />
         </div>
       </FadeIn>
 
@@ -110,6 +137,10 @@ export default function Idol2026() {
           <p>高貓的場真的走到哪都聽得到中文。這次也認識了不少華人圈的高貓粉絲，散場後的 off 會玩得很開心。</p>
           <p>看到りな也有來看高貓，還蠻開心的。</p>
           <p>這天也公布了四週年公演要在 Zepp 辦。去年三週年還在幕張，今年又回到 Zepp，心情還是有點複雜。想想當初差不多同一時間在 TikTok 爆紅的高貓跟 FZ，後來兩團的發展差了這麼多，總覺得高貓這幾年錯過了不少機會。這個講起來又是一大段故事了。看營運好像也沒什麼想往上衝的意思，自己追起來就越來越沒動力了。這也是後來決定淡坑的主要原因之一。當然，高貓還是很可愛！現在還是天天看可愛的すう跟惠里沙。</p>
+          <Photos items={[
+            ["05-06-106.webp", 960, 1280, "東京國際論壇場內的應援扇"],
+            ["05-06-114.webp", 960, 1280, "すう的團扇跟會場旗幟"],
+          ]} />
         </div>
       </FadeIn>
 
@@ -117,6 +148,10 @@ export default function Idol2026() {
         <Heading id="live-0509" date="05/09">ukka「Spread Your WINGS」@ Lives NAGOYA</Heading>
         <div className="space-y-4">
           <p>ukka 初見，會場就在樂高樂園旁邊。這天歌單裡熟的歌其實沒幾首，不過難得有機會跟りな拍 2S，蠻開心的。拍照的時候還跟她說，前幾天我們去看了同一場高貓！</p>
+          <Photos items={[
+            ["05-09-129.webp", 1280, 960, "會場旁邊的樂高樂園"],
+            ["05-09-132.webp", 960, 1280, "Lives NAGOYA 門口的紅色手燈"],
+          ]} />
         </div>
       </FadeIn>
 
@@ -135,6 +170,10 @@ export default function Idol2026() {
           <p>可能去年えびシャチ實在太神了，加上蝦中跟 ukka 又是官方認定的姊妹團，本來還蠻期待這次えびukka會有什麼特別的合作。結果就是兩團各唱自己的 part、互相 cover，再一起合唱，算是蠻一般的對邦形式。</p>
           <p>以前就看過好幾次えま在 blog 寫跟りな出去吃飯。難得看到えま跟りな一起站在台上，光是看她們在那邊互動就覺得好可愛。</p>
           <p>還有風見和香跟りな，兩個人去年一起參加過 SASUKE 偶像預選賽，這次台上跟 SASUKE 有關的互動也很有趣。</p>
+          <Photos items={[
+            ["05-12-154.webp", 960, 1280, "蝦中和 ukka 的手燈"],
+            ["05-12-155.webp", 1280, 960, "えびukka 對邦布條"],
+          ]} />
         </div>
       </FadeIn>
 
@@ -142,6 +181,9 @@ export default function Idol2026() {
         <Heading id="live-0523" date="05/23">GIRLS GIRLS FESTIVAL 2026 @ さがみ湖MORI MORI</Heading>
         <div className="space-y-4">
           <p>ukka 解散場前一天，還跑去相模湖的拼盤看高貓。雖然下著雨，すう還是很有元氣，記得她後來也有發文說有看到台下的水色手燈🩵 沒想到這裡的森林公園這麼大，又解鎖了一個新景點。</p>
+          <Photos items={[
+            ["05-23-176.webp", 1280, 960, "相模湖森林公園的展望台"],
+          ]} />
         </div>
       </FadeIn>
 
@@ -152,6 +194,10 @@ export default function Idol2026() {
           <p>講到 ukka，第一個想到的還是〈Re:RAY〉跟〈Aonity〉。硬要選一首最喜歡的話，應該是〈Aonity〉吧。去年底才跟朋友說明年想多看幾場，結果五月就看到最後一場了。真的蠻不甘心的。</p>
           <p>很多人透過〈Re:RAY〉回顧十年。而我聽〈Re:RAY〉的時候，卻還在認識這十年。</p>
           <p><a className="prose-link" href="https://hanayukii.dev/blog/ukka-final-chapter">那天回來寫的完整心得｜ukka Final Chapter</a></p>
+          <Photos items={[
+            ["05-24-207.webp", 960, 1280, "ukka 散場後的手燈和團扇"],
+            ["05-24-210.webp", 1280, 960, "Final Chapter 散場後的舞台"],
+          ]} />
         </div>
       </FadeIn>
 
@@ -166,6 +212,11 @@ export default function Idol2026() {
           <p>最感動的還是えま跟ゆな向陪了她們快四年的<a className="prose-link" href="https://www.youtube.com/watch?v=1whlhFZ27Ag&amp;t=279s">ハニーオレンジ和ミルクティー色道別的那段</a>。ゆな講著講著就哭了，後面居然還接〈なないろ〉，真的太催淚了。</p>
           <p>最後用〈スターダストライト〉收尾。年初看完 Kアリーナ 還有點意猶未盡，追完春巡又有新歌可以聽，總算開始期待接下來的蝦中了。</p>
           <p>這趟春巡蠻多場完售，連立川追加最終場也壓線賣完。這一年星塵發生了好多事，還是很想看蝦中繼續往更大的地方挑戰。</p>
+          <Photos items={[
+            ["06-06-226.webp", 1280, 960, "東京場，大家的團扇排在一起"],
+            ["06-06-227.webp", 960, 1280, "散場後一起吃飯的娃娃們"],
+            ["07-12-268.webp", 960, 1280, "立川最終場的娃娃和 2026 裝飾"],
+          ]} />
         </div>
       </FadeIn>
 
@@ -187,6 +238,9 @@ export default function Idol2026() {
           <p>後來順便去查了莉世以前的經歷，才覺得這場的副標題「a continuation of a dream」真的有洋蔥。繞了一大圈，現在有了新的團，又多了這麼多喜歡她的人，還能在這麼大的場地辦自己的生誕祭。</p>
           <p>後來重聽了莉世這場 cover 的〈完璧主義で☆〉，越聽越喜歡。莉世跟あゆちゃん一起唱的〈beautifulさ〉也很喜歡，可惜現在沒辦法重溫那天的版本了。</p>
           <p>最後用 <a className="prose-link" href="https://x.com/SWEET_STEADY/status/2085312778701877444">acoustic 版的〈ファンファーレ〉</a>收尾，這個版本真的極神，滿滿都是莉世的感情。很喜歡歌詞裡用喜悅的色彩重畫未來的地圖，讓記憶裡那些沉重的往事漸漸模糊的那段。再接到副歌那句「奏響革命之聲」，根本就是莉世一路走來的完美寫照。</p>
+          <Photos items={[
+            ["07-28-295.webp", 960, 1280, "莉世生誕祭的紫色手燈"],
+          ]} />
         </div>
       </FadeIn>
 
@@ -215,6 +269,10 @@ export default function Idol2026() {
           <h3 className="pt-4 text-xl font-bold text-warm">DAY 2｜場外組</h3>
           <p>這次 TIF 只先買了第一天的票，Day 2 本來想說當天再買，結果已經沒有當日券了。應該還是符號三團跟 iLiFE! 過於強大（？</p>
           <p>不過 8/1 這天一直下雨，沒買到票也算因禍得福。傍晚還是跑來台場當場外組，在場外聽到了 ≒JOY、≠ME、＝LOVE 的符號三連。那陣子蠻喜歡 iLiFE! 的〈きゃわぽっぴんどぅー〉這首怪歌，本來也有點想去看她們在 SMILE GARDEN 壓軸，可惜剛好跟符號三連撞場。</p>
+          <Photos items={[
+            ["07-31-301.webp", 960, 1280, "TIF 第一天和朋友的應援扇"],
+            ["08-01-343.webp", 1280, 960, "第二天晚上亮起來的 TIF 招牌"],
+          ]} />
         </div>
       </FadeIn>
 
@@ -231,6 +289,10 @@ export default function Idol2026() {
         <Heading id="live-0806" date="08/06">高嶺のなでしこ 4周年記念ライブ @ KT Zepp Yokohama</Heading>
         <div className="space-y-4">
           <p>現場聽還是蠻喜歡高貓的歌，不過四週年開在這麼小的場地，確實有點遺憾。這天營運還出了個包，安可都還沒唱完，就先把安可歌單貼出來了。這次還有台灣粉絲オフ会，蠻開心的。</p>
+          <Photos items={[
+            ["08-06-386.webp", 1280, 960, "四週年的成員旗幟"],
+            ["08-06-388.webp", 1280, 960, "四週年場內的應援周邊"],
+          ]} />
         </div>
       </FadeIn>
 
@@ -241,8 +303,16 @@ export default function Idol2026() {
           <p>第一天天氣超好，位置剛好在中間走道第一排，離小舞台也超近。還跟同伴一起被轉播鏡頭拍了個大特寫。這次的新歌〈スーパーブルー〉好喜歡！現場還公布了跟太鼓的合作，可惜明年的大學藝會剛好撞到過年。</p>
           <p>聽到ゆな要第一次主演電影《つりこまち》，真的好替她開心！後來也去看了，雖然看到的評價幾乎都在說是大爛片，不過能在大銀幕上看到ゆな當主角，還是蠻開心的。希望以後還能接到像《戀愛裁判》那種等級的好邀約。</p>
           <p>散場沿著山中湖走了半小時回飯店，滿天的星星。一路上還拍到了超美的夢幻湖景。</p>
+          <Photos items={[
+            ["08-08-439.webp", 1280, 960, "FAMIEN 第一晚的團扇和手燈"],
+            ["08-08-446.webp", 1280, 960, "散場沿著山中湖走回飯店時拍到的湖景"],
+          ]} />
           <p>第二天的歌單也太好了。光安可就有〈サドンデス〉、〈Family Complex〉、〈誘惑したいや〉跟<a className="prose-link" href="https://www.youtube.com/watch?v=RHSz7Z91eyA">〈放課後ゲタ箱ロッケンロールMX〉</a>。安可最後還看到莉子活力滿滿地登台，真的蠻開心的。</p>
           <p>明年今天也想跟你見面。明年也一起去 FAMIEN 吧！</p>
+          <Photos items={[
+            ["08-08-416.webp", 960, 1280, "FAMIEN 會場入口的娃娃"],
+            ["08-09-456.webp", 960, 1280, "第二天在草地上排好的成員周邊"],
+          ]} />
         </div>
       </FadeIn>
 
@@ -255,6 +325,9 @@ export default function Idol2026() {
           <p>這天也終於初見 iLiFE!，〈きゃわぽっぴんどぅー〉現場超嗨！其他歌雖然都不太認識，整場看下來還是覺得她們滿滿的 power。</p>
           <p>看蝦中也有前方席，離舞台超近。這天成員也沒到齊，整場還是很熟悉的蝦中夏日 fes。</p>
           <p>蝦中看完還跑去看了西川貴教。這天是用本名出演，沒掛 T.M.Revolution 的名義，沒聽到那陣子超紅的〈HOT LIMIT〉有點可惜。</p>
+          <Photos items={[
+            ["08-10-491.webp", 1280, 960, "LuckyFes 的彩色招牌"],
+          ]} />
         </div>
       </FadeIn>
 
@@ -264,6 +337,10 @@ export default function Idol2026() {
           <p>第一次看超心宣的專場，整場大部分的歌都認識，喜歡的歌也蠻多的。只是開始認真聽她們的時間還不長，還少了點一路聽下來累積的感情。</p>
           <p>這天坐在 SGC 四樓，拍到不少可愛的仁香。她看到人家手機背面放著一張她不認識的偶像照片，氣噗噗地問「這是誰？」這幕也剛好被我拍到了😂</p>
           <p>意外發現えま也來看了。居然有跟推一起來看超心宣的一天。</p>
+          <Photos items={[
+            ["08-22-513.webp", 1280, 960, "超心宣的應援扇和手燈"],
+            ["08-22-523.webp", 960, 1280, "攝可時間拍到的仁香"],
+          ]} />
         </div>
       </FadeIn>
 
@@ -274,6 +351,10 @@ export default function Idol2026() {
           <p>「STEADY→REVOLUTION　革命の音 鳴らして」</p>
           <p>之前寫<a className="prose-link" href="https://home.gamer.com.tw/artwork.php?sn=6381010">翻譯文系列</a>的那幾首經典曲都排在中後段，滿滿都是喜歡的歌，可惜少了超可愛的〈YAKIMOCHI〉🥲 還好後來冬巡每場都有聽到，真的好喜歡這首！轉場短劇也拍得超好笑，花車繞了好多次，整場全速前進，完全沒有冷場。雖然座位有點遠，不過周圍的 call 也很燃，整場超投入的。</p>
           <p>最後<a className="prose-link" href="https://www.youtube.com/watch?v=cxrVYbl1sPQ">驚喜公布武道館</a>真的太神了！發表影片一放，大家哭成一團。追了兩個月就能在現場一起見證這麼多劇情，真的可以這麼幸福嗎😭</p>
+          <Photos items={[
+            ["08-23-552.webp", 1280, 960, "結衣娃娃跟愛心花籃"],
+            ["08-23-554.webp", 960, 1280, "結衣和莉世的娃娃一起看舞台"],
+          ]} />
         </div>
       </FadeIn>
 
@@ -284,6 +365,9 @@ export default function Idol2026() {
           <p>中間播了好多一路走來的影像，還頒了卒業證書，成員一個一個輪流說感言，真的就像在參加美來的畢業典禮，又是一大堆洋蔥。</p>
           <p>很喜歡這天開放攝影的〈可愛くてごめん〉，大家輪流圍到美來身邊，最後抱成一團。惠里沙整場感覺也哭了好多次。</p>
           <p>還有滿場的紅色跟安可的手幅，從公演規格到團魂都完全拉滿了🥲 雖然不算美來推，還是哭了好多次。希望美來接下來的人生旅程一切順利，也期待剩下八個人能看到更好的風景。</p>
+          <Photos items={[
+            ["08-25-567.webp", 1280, 960, "美來卒業公演的紅色花籃"],
+          ]} />
         </div>
       </FadeIn>
 
@@ -291,6 +375,9 @@ export default function Idol2026() {
         <Heading id="live-0925" date="09/25">SKE48 ASIA TOUR 2026 TAIPEI @ 三創 CLAPPER STUDIO</Heading>
         <div className="space-y-4">
           <p>趁這次台北公演也補聽了一些 SKE 的新歌，最近兩首〈サンダルだぜ〉跟〈ため息未来〉都蠻不錯的。伊藤実希好可愛。</p>
+          <Photos items={[
+            ["09-25-584.webp", 1280, 960, "SKE48 台北公演舞台"],
+          ]} />
         </div>
       </FadeIn>
 
@@ -301,6 +388,10 @@ export default function Idol2026() {
           <p>上個月一看到公布的陣容，就覺得這下只好再加一趟行程了。兩邊整團都好喜歡，看誰都覺得好可愛。難得還能同時穿兩團的衣服，SS 制服配 FAMIEN 球衣，還蠻有趣的。</p>
           <p>〈仮契約のシンデレラ〉開頭那段，ゆな一人分飾兩角，超可愛。SS 唱了<a className="prose-link" href="https://x.com/SWEET_STEADY/status/2122311105079103925">〈ラブリースマイリーベイビー〉</a>，蝦中唱了<a className="prose-link" href="https://www.instagram.com/reel/Dfzc26hT_tJ/">〈Call me,Tell me〉</a>。後來還看到兩團一起跳<a className="prose-link" href="https://www.youtube.com/watch?v=jlSodaUgEg8">〈SWEET STEP〉</a>跟<a className="prose-link" href="https://www.instagram.com/reel/DfzTZbKzmbZ/">〈Choose みー！〉</a>。</p>
           <p>莉世也有提到自己很早就有在看蝦中，去翻了一下 X，居然還找得到她 2015 年去 SSA 看蝦中的貼文！之前也跟安本合作過，現在又換成兩團一起辦對邦，這樣的緣分真的好棒。</p>
+          <Photos items={[
+            ["11-16-595.webp", 360, 480, "Zepp Haneda 前兩團的手燈"],
+            ["11-16-598.webp", 360, 480, "散場後跟 Zepp 招牌合照的娃娃"],
+          ]} />
         </div>
       </FadeIn>
 
@@ -353,6 +444,10 @@ export default function Idol2026() {
           <p>冬天的場真的蠻好玩的！〈Snow Sparkle〉也是一首超美的冬季曲。舞台就以歌詞裡的水晶球為主題，這次的冬衣裝也超可愛！</p>
           <p>大阪場可以拍〈ちょーだいHAPPY！〉，回來也剪了幾支可愛的 Shorts。攝可是好文化。</p>
           <p>後來為了搞清楚那聲「いっせーの！」到底是誰喊的，還跑回去翻歌割。</p>
+          <Photos items={[
+            ["12-03-636.webp", 960, 1280, "大阪場的結衣娃娃"],
+            ["12-03-639.webp", 960, 1280, "フェニーチェ堺前的水色手燈"],
+          ]} />
         </div>
       </FadeIn>
 
@@ -362,6 +457,10 @@ export default function Idol2026() {
           <p>結衣回到家鄉愛知，還綁了雙馬尾。這場的位置比大阪近，〈ちょーだいHAPPY！〉幾乎整首都拍成了<a className="prose-link" href="https://www.youtube.com/watch?v=CKB9aaZk3d0">おゆい推しカメラ</a>，拍得蠻清楚的。</p>
           <p>回來也剪了好多可愛的片段，特別喜歡她蹦蹦跳跳下階梯、一路跑到舞台邊那段，雙馬尾跟著一甩一甩的，真的好像小動物🐹</p>
           <p>幕間影片裡大家聊起冬天的回憶，也看到了好多成員小時候的照片。</p>
+          <Photos items={[
+            ["12-06-652.webp", 960, 1280, "愛知場的結衣旗幟和娃娃"],
+            ["12-06-655.webp", 960, 1280, "結衣娃娃跟場內的雪花舞台"],
+          ]} />
         </div>
       </FadeIn>
 
@@ -370,6 +469,10 @@ export default function Idol2026() {
         <div className="space-y-4">
           <p>一進場就想說，怎麼一直在放乃木坂的歌，完全是 OG 時期的經典大串燒！居然每一首都認識，好感動。後來聽白石說，她當初就是看了乃木坂才想當偶像的。結果輪到她翻唱乃木坂的〈Threefold choice〉，這首我就不認識了哈哈。</p>
           <p><a className="prose-link" href="https://www.youtube.com/watch?v=1zpgjiUarDE">生誕限定版的〈女子睡衣派對〉</a>好可愛，整首歌改得滿滿都是「まゆみ」跟「白石」。為了剪影片也好好研究了一下歌詞。還有白石差點被莉世吃掉那段，後來也特地剪了一支。結果才發現，原來莉世真的常常在後台吃白石（啥</p>
+          <Photos items={[
+            ["12-08-674.webp", 360, 480, "白石生誕祭的紅色舞台"],
+            ["12-08-676.webp", 360, 480, "紅色舞台前的團扇和娃娃"],
+          ]} />
         </div>
       </FadeIn>
 
@@ -391,6 +494,9 @@ export default function Idol2026() {
           <p>沒想到阿玲唱到一半突然失聲。遇到這種前所未有的狀況，看到她們臨場應變、互相支援，還有台下粉絲溫暖的應援，這就是所謂的團魂吧。阿玲也一直很努力地在手板上寫字跟大家溝通，看得出來她覺得很抱歉，但大家心裡想的一定都是「不用道歉啊！」</p>
           <p>雖然已經好多年沒在追桃草了，現在也不會特別想補後來新出的歌，但果然還是很喜歡那些早期的經典曲。十幾年前不知道聽了多少次的歌，尤其很多都是聖誕節才聽得到的冬曲，現在終於能在現場聽到，有種跨越時空的感動。</p>
           <p>第一次的ももクリ，比想像中還喜歡太多了。也很期待桃草從 19 週年邁向 20 週年的企劃，會再寫下什麼精彩的篇章。</p>
+          <Photos items={[
+            ["12-11-687.webp", 480, 360, "ももクリ會場入口的聖誕招牌"],
+          ]} />
         </div>
       </FadeIn>
 
@@ -398,6 +504,10 @@ export default function Idol2026() {
         <Heading id="live-1212" date="12/12–13">KAWAII LAB. Christmas SESSION @ 有明アリーナ</Heading>
         <div className="space-y-4">
           <p>七月第一次去代代木，十二月的聖誕場就直接兩天都去了。其實還是有好多歌沒聽過，也還有好多成員不認識。不過兩天下來也聽到了很多喜歡的歌，第一天還聽到 SS 唱 CANDY TUNE 的〈エトセトLOVE YOU〉。有機會再多認識一下 KAWAII LAB. 這個大家族的成員。</p>
+          <Photos items={[
+            ["12-13-727.webp", 960, 1280, "有明 Arena 的水色手燈"],
+            ["12-13-732.webp", 480, 360, "散場後的結衣娃娃和啤酒"],
+          ]} />
         </div>
       </FadeIn>
 
