@@ -499,7 +499,19 @@ export default function Idol2026() {
       <FadeIn>
         <Heading id="live-1208" date="12/08"><a className="prose-link" href="https://www.youtube.com/watch?v=Z_tIkwwfUB4">白石まゆみ生誕祭</a> @ SGCホール有明</Heading>
         <div className="space-y-4">
-          <p>一進場就想說，怎麼一直在放乃木坂的歌，完全是 OG 時期的經典大串燒！居然每一首都認識，好感動。後來聽白石說，她當初就是看了乃木坂才想當偶像的。結果輪到她翻唱乃木坂的〈Threefold choice〉，這首我就不認識了哈哈。</p>
+          <div className="grid items-start gap-4 sm:grid-cols-[1fr_14rem]">
+            <div className="space-y-4">
+              <p>一進場就想說，怎麼一直在放乃木坂的歌，完全是 OG 時期的經典大串燒！居然每一首都認識，好感動。</p>
+              <p>當天還在 X 看到有人整理開演前跟散場後的歌單，17 首裡面有 12 首乃木坂、5 首 SS。〈バレッタ〉、〈太陽ノック〉、〈ガールズルール〉、〈裸足でSummer〉……</p>
+              <p>後來聽白石說，她當初就是看了乃木坂才想當偶像的。結果輪到她翻唱乃木坂的〈Threefold choice〉，這首我就不認識了哈哈。</p>
+            </div>
+            <figure className="mx-auto max-w-72">
+              <a href="/media/idol-2026/photos/12-08-bgm.webp" target="_blank" rel="noopener noreferrer">
+                <Image src="/media/idol-2026/photos/12-08-bgm.webp" alt="白石生誕祭開演前與散場後的 17 首背景音樂歌單" width={360} height={494} unoptimized className="h-auto w-full rounded-lg" />
+              </a>
+              <figcaption className="mt-2 text-sm text-text-muted">12/8 開演前、散場後 BGM，X 上的粉絲整理</figcaption>
+            </figure>
+          </div>
           <p><a className="prose-link" href="https://www.youtube.com/watch?v=1zpgjiUarDE">生誕限定版的〈女子睡衣派對〉</a>好可愛，整首歌改得滿滿都是「まゆみ」跟「白石」。為了剪影片也好好研究了一下歌詞。還有白石差點被莉世吃掉那段，後來也特地剪了一支。結果才發現，原來莉世真的常常在後台吃白石（啥</p>
           <Photos items={[
             ["12-08-674.webp", 360, 480, "白石生誕祭的紅色舞台"],
