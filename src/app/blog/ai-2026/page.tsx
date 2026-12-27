@@ -1,3 +1,4 @@
+import Image from "next/image";
 import type { Metadata } from "next";
 import ArticleHeader from "@/components/ArticleHeader";
 import FadeIn from "@/components/FadeIn";
@@ -31,6 +32,8 @@ export default function Ai2026() {
         <Heading id="work">今年都在跟 AI 做什麼</Heading>
         <p>今年換到做晶片設計自動化（EDA）的新創工作。之前寫過一篇<a href="/blog/leaving-google">離開 Google 半年後的轉職紀錄</a>，最近回頭看，當時希望能多做點演算法跟底層相關的東西，這點倒是很符合期待。</p>
         <p>工作上大量用 Claude 寫程式，自己還是會花不少時間看 C++。像是某個物件的生命週期到底從哪裡開始，或是把一段程式的 memory order 放寬會發生什麼事。九月也把一些常用的例子整理成<a href="/blog/cpp-atomic-relaxed">文章</a>放在這邊。</p>
+        <p>以前打競程的時候，看到 AI 又解出了哪一題，還會想點進去看看這題大概什麼難度、換自己要寫多久。最近在看的已經是 AI 又證明了什麼數學問題，還要先搞懂原本的問題在問什麼。</p>
+        <p>花了這麼多年練寫程式，看到這個進步速度，說完全不焦慮好像也騙人。不過每次有新模型出來，自己也是很想趕快拿手上的東西試試看的那個。</p>
         <p>有趣的是，ChatGPT 在年度回顧裡特別挑了十二月工作卡住時的幾句話來寫。看完覺得好像還是要平衡報導一下，最近 project 有了不少進展，年底其實過得蠻開心的，現在對工作也很有熱忱。</p>
         <p>想想也是，卡住的時候會開個分頁跟它聊半天，做出來之後就繼續做下一個東西了，好像很少特地回去跟它說一聲。</p>
       </FadeIn>
@@ -42,15 +45,34 @@ export default function Ai2026() {
         <p>年底比較常在打的是世紀帝國 II，目前單挑 1500、團戰 1400。這邊 ChatGPT 的情報也有點落後，還停在單挑 1300 多。</p>
         <p>一開始只是想看高手用中國打阿拉伯都怎麼開，找了幾場紀錄檔，想知道幾分點封建、怎麼配村、後面轉什麼兵。後來跟 Codex 做了一個練功房，連配村的統計都有坑。每項資源各自取中位數，加起來居然會比當時的村民還多。</p>
         <p>最近又在玩每日一題。給一個對戰情境，先不要公布答案，等我選完再討論。有時候題目看到一半就想先問，這些情報當下真的看得到嗎？</p>
+        <figure className="my-7">
+          <a href="https://hanayukii.github.io/aoe2-practice-room/"><Image src="/images/ai-2026/practice.png" width={1250} height={760} alt="世紀帝國 II 練功房，記錄最近幾場點城堡時代時挖金的村民數" className="h-auto w-full rounded-lg border border-border" /></a>
+          <figcaption className="mt-2 text-sm">這場點城的時候只有兩個人在挖金。點圖可以看練功房的公開版。</figcaption>
+        </figure>
+        <p>以前想到這種小工具，光想到還要自己刻前端就有點懶。現在可以先叫 AI 做一版，自己用個幾天再慢慢改。之前想排高嶺のなでしこ最喜歡的十首歌，也順手做了個排序器。當然有些東西做完就沒再打開過，GitHub 上倒是多了不少 repo。</p>
       </FadeIn>
       <FadeIn>
         <Heading id="video">今年硬碟怎麼這麼快就滿了</Heading>
+        <div className="my-6 grid items-center gap-5 sm:grid-cols-[1fr_12rem]">
         <p>十月去新加坡看 F1，想試試看交給 AI 剪 Vlog 可以做到什麼程度。出發前沒特別想腳本，除了賽車，吃飯、走路、沿途風景都隨手拍了一些。回來剪出來的效果意外不錯，<a href="/blog/ai-vlog-notes">成品跟做法放在這篇</a>。至於 F1，下次可能看正賽就好了。</p>
+        <a href="/blog/ai-vlog-notes" className="mx-auto max-w-48"><Image src="/images/ai-vlog/singapore-cover.jpg" width={1080} height={1920} className="h-auto w-full rounded-lg" alt="新加坡 F1 夜景，一週旅行 Vlog 封面" /></a>
+        </div>
         <p>不過今年剪最多的還是偶像影片，主要發在 B 站。從翻歌詞、上中日字幕，到後來做歌割，想讓大家一邊聽一邊看到現在換誰唱、每個人累計唱了幾秒。做 SWEET STEADY 的〈Snow Sparkle〉時，還加了會上下跑的排名跟飄來飄去的小冰晶。</p>
         <p>最近做得最開心的一支，原片從頭到尾只有一張封面。</p>
         <p>私立恵比寿中学的新歌〈なかよしになろ なにしよかな〉，光是歌名倒過來念就一樣。歌詞裡玩了很多日文接龍的梗，還把告白跟接吻寫在一起，「すきですでキス」也是回文。</p>
         <p>為了讓看中文的人也能跟著玩，試著把接龍的頭尾假名放大，回文就讓動畫往兩邊跑。前幾版還很熱心寫了「正著念」「倒著念」，看完成品覺得動畫都演給你看了，這幾個字實在有點多餘，又叫它拿掉。</p>
+        <div className="my-7 grid gap-5 sm:grid-cols-2">
+          <figure>
+            <a href="/images/ai-2026/snow.jpg"><Image src="/images/ai-2026/snow.jpg" width={1440} height={810} alt="Snow Sparkle 七人合唱畫面與左側的成員演唱時間排名" className="h-auto w-full rounded-lg" /></a>
+            <figcaption className="mt-2 text-sm">〈Snow Sparkle〉七人合唱</figcaption>
+          </figure>
+          <figure>
+            <a href="/images/ai-2026/ebichu.jpg"><Image src="/images/ai-2026/ebichu.jpg" width={1440} height={810} alt="蝦中新歌把まさかさ和さかさま排成一組回文" className="h-auto w-full rounded-lg" /></a>
+            <figcaption className="mt-2 text-sm">まさかさ，反過來就是さかさま</figcaption>
+          </figure>
+        </div>
         <p>後來官方公開歌割圖才發現，連第一句都是えま接ゆな，最後再換ゆな接えま。又有東西可以改了。</p>
+        <p>以前看日本偶像的影片，常常也在等有沒有人要做中字，結果今年自己做得蠻開心的。有些歌平常循環了幾十次，為了上字幕一句一句對，才第一次注意到歌詞在玩什麼梗。偶爾看到有人留言說終於看懂了，也很開心。</p>
       </FadeIn>
       <FadeIn>
         <Heading id="memories">有去真是太好了</Heading>
@@ -58,7 +80,9 @@ export default function Ai2026() {
         <p>ChatGPT 還翻到之前回顧 TEAM SHACHI 名古屋城那場，當時說好冷，有去真是太好了。</p>
         <p>十二月去看帆華的活動，聽到她跟菜緒一起唱〈Chérie!〉，去年解散場沒聽到的小遺憾，居然在這裡補到了。當天晚上又跑去有明，第一次看ももクリ。十幾年前聽了不知道多少次的〈白い風〉跟〈今宵、ライブの下で〉，終於在現場聽到了，真的有種跨越時空的感動。</p>
         <p>後來請 AI 幫忙修稿，它覺得「跨越時空的感動」太像作文，建議刪掉。可是當天就真的是這種感覺啊。</p>
-        <p>寫這篇的時候，又一路回顧了今年好多精彩的回憶。也很慶幸這次有把當時隨手打的幾句話留下來。明年除了卡關的時候，偶爾做出什麼很開心的東西，應該也可以順手回去講一下。</p>
+        <p>寫這篇的時候，又一路回顧了今年好多精彩的回憶。</p>
+        <p>平常沒什麼寫日記的習慣，沒想到今年留下來最像日記的東西，居然是跟 AI 的聊天紀錄。演唱會看了哪幾場，還可以翻票根跟照片。至於那天散場後最想講的是哪一句話，可能真的只有當下跑去問「這句日文怎麼講比較自然」的時候有記下來。</p>
+        <p>以後偶爾也該回去補一下後續。</p>
         <p>先回去跟 ChatGPT 說世紀帝國已經 1500 了。</p>
       </FadeIn>
     </div>
