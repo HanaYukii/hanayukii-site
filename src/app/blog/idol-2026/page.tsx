@@ -379,10 +379,13 @@ export default function Idol2026() {
           <p>剛入坑就趕上 SS 第一次單獨 Arena 公演，這場 PIA 也完售了。〈すいすてたいむ〉一開場，聽到全場一起喊成員的名字就好感動。第一次體驗全場官棒中控，效果真的好震撼，官棒本身的造型也超可愛。</p>
           <p>「STEADY→REVOLUTION　革命の音 鳴らして」</p>
           <p>之前寫<a className="prose-link" href="https://home.gamer.com.tw/artwork.php?sn=6381010">翻譯文系列</a>的那幾首經典曲都排在中後段，滿滿都是喜歡的歌，可惜少了超可愛的〈YAKIMOCHI〉🥲 還好後來冬巡每場都有聽到，真的好喜歡這首！轉場短劇也拍得超好笑，花車繞了好多次，整場全速前進，完全沒有冷場。雖然座位有點遠，不過周圍的 call 也很燃，整場超投入的。</p>
-          <p>最後<a className="prose-link" href="https://www.youtube.com/watch?v=cxrVYbl1sPQ">驚喜公布武道館</a>真的太神了！發表影片一放，大家哭成一團。追了兩個月就能在現場一起見證這麼多劇情，真的可以這麼幸福嗎😭</p>
           <Photos items={[
             ["08-23-552.webp", 1280, 960, "結衣娃娃跟愛心花籃"],
             ["08-23-554.webp", 960, 1280, "結衣和莉世的娃娃一起看舞台"],
+          ]} />
+          <p>最後<a className="prose-link" href="https://www.youtube.com/watch?v=cxrVYbl1sPQ">驚喜公布武道館</a>真的太神了！發表影片一放，大家哭成一團。追了兩個月就能在現場一起見證這麼多劇情，真的可以這麼幸福嗎😭</p>
+          <Photos items={[
+            ["08-23-budokan.webp", 1280, 960, "現場大螢幕公布冬巡及 2027 年 3 月 4 日日本武道館公演"],
           ]} />
         </div>
       </FadeIn>
