@@ -10,7 +10,7 @@ import RelatedPosts from "@/components/RelatedPosts";
 export const metadata: Metadata = articleMetadata("/blog/claude-call-codex", {
   title: "讓 Claude Code 呼叫 Codex | 花雪 HanaYukii",
   description:
-    "用官方外掛在 Claude Code 裡呼叫 Codex：安裝、review、任務委派與額度注意事項。",
+    "用官方外掛在 Claude Code 裡呼叫 Codex：安裝、review、任務委派、交接與額度注意事項。",
   openGraph: {
     title: "讓 Claude Code 呼叫 Codex",
     description:
@@ -72,10 +72,32 @@ export default function ClaudeCallCodex() {
             也可以直接對 Claude 說「請 Codex review 這份 diff」。委派修改時，別讓兩邊同時改同一批檔案；
             背景工作可用 <code>/codex:cancel</code> 取消。
           </p>
+        </FadeIn>
+        <FadeIn>
+          <Heading id="handoff">換到 Codex 繼續做</Heading>
           <p>
-            若想整段換到 Codex 繼續，用 <code>/codex:transfer</code>。
-            它會匯入目前對話並給出 <code>codex resume</code> 指令；需要支援 session import 的 Codex 版本。
-            這是移交對話，不是請 Codex 做完後回報。
+            上面都是請 Codex 做完再回報。若要整個換過去，可以帶對話，也可以只帶檔案。
+          </p>
+          <p>
+            還在 Claude Code 裡，就用 <code>/codex:transfer</code> 匯入目前對話，再執行它給的{" "}
+            <code>codex resume</code> 指令。外掛要 1.0.5 以上，Codex 太舊也要先更新。
+          </p>
+          <p>
+            已經離開 Claude Code，就開 Codex 輸入 <code>/import</code>，選 Claude Code 和要接的對話。
+            這是 Codex CLI 0.140.0 加入的內建功能，不用裝外掛，可匯入最近 30 天內最多 50 段對話；設定與限制見{" "}
+            <a href="https://learn.chatgpt.com/docs/import" className="prose-link">匯入說明</a>。
+          </p>
+          <p>
+            對話太長、中途繞了很多路，或是要換人接手時，只交接檔案比較乾淨。先請 Claude 停在一個段落：
+          </p>
+          <Code lang="text">{"先做完 TASK.md 的第 1、2 步並跑測試，然後更新 PROGRESS.md 就停手。\n寫下：完成了什麼、做過哪些決定、測試指令與結果、下一步。"}</Code>
+          <p>再到同一個資料夾開 Codex：</p>
+          <Code lang="text">{"讀 TASK.md 和 PROGRESS.md，先用 git status、git diff 和測試確認目前狀態，\n再接著做第 3、4 步，最後跑完整測試並更新 PROGRESS.md。"}</Code>
+          <p>
+            PROGRESS.md 只放這次任務的進度。編譯指令、程式風格這類長期規則放 <code>AGENTS.md</code>，兩邊都能讀：
+            Claude Code 從 2.1.277 起，在沒有 <code>CLAUDE.md</code> 時會直接讀它；已經有的話，在{" "}
+            <code>CLAUDE.md</code> 加一行 <code>@AGENTS.md</code>。細節見{" "}
+            <a href="https://code.claude.com/docs/en/memory#agents-md" className="prose-link">Claude Code 文件</a>。
           </p>
         </FadeIn>
         <FadeIn>
@@ -100,7 +122,7 @@ export default function ClaudeCallCodex() {
             Codex 委派給 Claude 模型要用 <code>claude -p</code>，不是只暴露工具的 <code>claude mcp serve</code>。
             範例與權限設定放在〈<Link href="/blog/codex-call-claude" className="prose-link">讓 Codex 呼叫 Claude Code</Link>〉。
           </p>
-          <p className="mt-6 text-sm text-text-muted">2026-10-15 依官方文件更新；本次未重新執行模型互呼測試。</p>
+          <p className="mt-6 text-sm text-text-muted">2026-12-30 依官方文件補上交接做法；本次未實際執行交接測試。</p>
         </FadeIn>
       </div>
       <RelatedPosts href="/blog/claude-call-codex" />

@@ -225,9 +225,9 @@ export const posts: Post[] = [
   {
     title: "讓 Claude Code 呼叫 Codex",
     date: "2026-06-16",
-    updated: "2026-10-15",
+    updated: "2026-12-30",
     summary:
-      "用官方外掛在 Claude Code 裡呼叫 Codex：安裝、review、任務委派與額度注意事項。",
+      "用官方外掛在 Claude Code 裡呼叫 Codex：安裝、review、任務委派、交接與額度注意事項。",
     tags: ["AI", "Tooling"],
     tagStyle: "text-primary",
     href: "/blog/claude-call-codex",
