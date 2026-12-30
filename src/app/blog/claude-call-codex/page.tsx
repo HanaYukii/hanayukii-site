@@ -74,6 +74,54 @@ export default function ClaudeCallCodex() {
           </p>
         </FadeIn>
         <FadeIn>
+          <Heading id="tmux">長期合作：讓 Codex 待在 tmux</Heading>
+          <p>
+            單次 review 用外掛就夠。要讓同一個 Codex 記得前幾輪的背景，可以把它開在 tmux，由 Claude 送訊息、等報告檔：
+          </p>
+          <Code lang="bash">{[
+            "# 開一個固定的 Codex；要接舊對話就改成 codex resume <SESSION_ID>",
+            'tmux new -d -s codex-review -c ~/my-repo "codex"',
+            "",
+            "# 送工作：-l 代表照原文輸入，Enter 分開送",
+            'tmux send-keys -t codex-review -l "讀 review-task.md，照裡面的要求做"',
+            "tmux send-keys -t codex-review Enter",
+            "",
+            "# 看畫面，確認它真的開始做",
+            "tmux capture-pane -p -t codex-review",
+            "",
+            "# 等報告；每件工作都用新檔名，才不會讀到上一輪的",
+            "until [ -s review-02.md ]; do sleep 15; done",
+          ].join("\n")}</Code>
+          <p>
+            訊息送出不等於收到。文字可能卡在輸入列，這時看過畫面再補一次 Enter，不要整段重貼。
+            畫面上有選單就先停手：我遇過額度偏低時跳出換模型的選單，腳本多按的 Enter 直接選了小模型，那幾份 review 只好重做。
+          </p>
+          <Heading id="review-prompt">Review 的 prompt</Heading>
+          <p>
+            最有用的是請 Codex 動手推翻結論，不是再看一遍。有次它把我們打算用的修法拿到副本上試，
+            證明正常情況也會被報成錯誤，送出前就改掉了。<code>review-task.md</code> 大概這樣寫：
+          </p>
+          <Code lang="text">{[
+            "審查 <COMMIT>，上次的結論在 review-01.md，不用重做。",
+            "",
+            "1. 上次的問題修好了嗎？用原本的反例再跑一次。",
+            "2. 拿掉修正後，新測試會不會失敗？",
+            "3. 和 main 相比，有沒有變差的情況？",
+            "",
+            "範圍：既有檔案只讀，實驗放在 /tmp/codex-review。",
+            "禁止：安裝或下載套件、push、對外留言、刪除檔案。",
+            "輸出：寫到 review-02.md，15 行內，第一行寫結論。",
+            "      實測、推論、沒確認的分開寫。",
+          ].join("\n")}</Code>
+          <p>
+            禁止事項要寫出來，我就遇過沒寫不能安裝，它自己下載了一大包套件。但這只是口頭約定，真正的限制還是看 Codex 的 sandbox 和核准設定。
+          </p>
+          <p>
+            收到報告後，自己讀過關鍵程式碼、重跑反例再決定。它有時會為了很少發生的問題建議擋下變更，
+            所以要另外判斷嚴重程度，但也別太快當成小事。
+          </p>
+        </FadeIn>
+        <FadeIn>
           <Heading id="handoff">換到 Codex 繼續做</Heading>
           <p>
             上面都是請 Codex 做完再回報。若要整個換過去，可以帶對話，也可以只帶檔案。
@@ -122,7 +170,7 @@ export default function ClaudeCallCodex() {
             Codex 委派給 Claude 模型要用 <code>claude -p</code>，不是只暴露工具的 <code>claude mcp serve</code>。
             範例與權限設定放在〈<Link href="/blog/codex-call-claude" className="prose-link">讓 Codex 呼叫 Claude Code</Link>〉。
           </p>
-          <p className="mt-6 text-sm text-text-muted">2026-12-30 依官方文件補上交接做法；本次未實際執行交接測試。</p>
+          <p className="mt-6 text-sm text-text-muted">2026-12-30 依官方文件補上交接做法；tmux 與 review 的部分來自實際使用（codex-cli 0.179.0），交接流程未實測。</p>
         </FadeIn>
       </div>
       <RelatedPosts href="/blog/claude-call-codex" />
