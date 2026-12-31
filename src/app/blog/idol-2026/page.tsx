@@ -422,7 +422,7 @@ export default function Idol2026() {
           <p>蝦中跟 SS 的對邦，對我來說真的是夢幻共演！可惜蝦中這天只有六個人，印象中えま也沒辦法唱歌。今年下半年大家輪流身體不舒服，想看八個人到齊還真難。</p>
           <p>上個月一看到公布的陣容，就覺得這下只好再加一趟行程了。兩邊整團都好喜歡，看誰都覺得好可愛。難得還能同時穿兩團的衣服，SS 制服配 FAMIEN 球衣，還蠻有趣的。</p>
           <p>〈仮契約のシンデレラ〉開頭那段，ゆな一人分飾兩角，超可愛。SS 唱了<a className="prose-link" href="https://x.com/SWEET_STEADY/status/2122311105079103925">〈ラブリースマイリーベイビー〉</a>，蝦中唱了<a className="prose-link" href="https://www.instagram.com/reel/Dfzc26hT_tJ/">〈Call me,Tell me〉</a>。後來還看到兩團一起跳<a className="prose-link" href="https://www.youtube.com/watch?v=jlSodaUgEg8">〈SWEET STEP〉</a>跟<a className="prose-link" href="https://www.instagram.com/reel/DfzTZbKzmbZ/">〈Choose みー！〉</a>。</p>
-          <p>莉世也有提到自己很早就有在看蝦中，去翻了一下 X，居然還找得到她 2015 年去 SSA 看蝦中的貼文！之前也跟安本合作過，關係真好。</p>
+          <p>莉世也有提到自己很早就有在看蝦中，去翻了一下 X，居然還找得到她 2015 年去 SSA 看蝦中的貼文！之前就跟蝦中一起拍過〈えびチリ〉，看了<a className="prose-link" href="https://sweetsteady.asobisystem.com/blog/detail/104691/">她的 blog</a> 才知道，原來跟安本也早就在節目上變熟了，關係真好。</p>
           <Photos items={[
             ["11-16-595.webp", 360, 480, "Zepp Haneda 前兩團的手燈"],
             ["11-16-598.webp", 360, 480, "散場後跟 Zepp 招牌合照的娃娃"],
@@ -434,7 +434,7 @@ export default function Idol2026() {
         <Heading id="live-1117" date="11/17">私立恵比寿中学 × カネヨリマサル @ Zepp Haneda</Heading>
         <div className="space-y-4">
           <p>放課後ロッケンロール第二天也來了，這天跟蝦中對邦的是カネヨリマサル。前一天跟 SS 對邦，感覺兩邊的粉絲人數蠻接近的，這天就明顯比較像蝦中的主場。平常幾乎都在看偶像，難得有機會看樂團的現場。</p>
-          <p>主唱ちとせみな就是幫蝦中寫〈スーパーブルー〉的詞曲作者。很喜歡她的聲線，很特別又很好聽，短髮造型也好好看。這天還聽到了<a className="prose-link" href="https://www.youtube.com/watch?v=BHxMouiSh3w">〈スーパーブルー〉self cover 版</a>的初披露，後來也公布了發行消息。這種地方樂團一起玩了這麼多年、慢慢發展上來，也是不錯的故事。</p>
+          <p>主唱ちとせみな就是幫蝦中寫〈スーパーブルー〉的詞曲作者。很喜歡她的聲線，很特別又很好聽，短髮造型也好好看。這天還聽到了<a className="prose-link" href="https://www.youtube.com/watch?v=BHxMouiSh3w">〈スーパーブルー〉self cover 版</a>的初披露，後來也公布了發行消息。從高中輕音部一起玩到現在，也是不錯的故事。</p>
           <Photos items={[
             ["11-17-625.webp", 1280, 960, "11 月 17 日散場時的 Zepp Haneda 招牌"],
           ]} />
