@@ -422,7 +422,7 @@ export default function Idol2026() {
           <p>蝦中跟 SS 的對邦，對我來說真的是夢幻共演！可惜蝦中這天只有六個人，印象中えま也沒辦法唱歌。今年下半年大家輪流身體不舒服，想看八個人到齊還真難。</p>
           <p>上個月一看到公布的陣容，就覺得這下只好再加一趟行程了。兩邊整團都好喜歡，看誰都覺得好可愛。難得還能同時穿兩團的衣服，SS 制服配 FAMIEN 球衣，還蠻有趣的。</p>
           <p>〈仮契約のシンデレラ〉開頭那段，ゆな一人分飾兩角，超可愛。SS 唱了<a className="prose-link" href="https://x.com/SWEET_STEADY/status/2122311105079103925">〈ラブリースマイリーベイビー〉</a>，蝦中唱了<a className="prose-link" href="https://www.instagram.com/reel/Dfzc26hT_tJ/">〈Call me,Tell me〉</a>。後來還看到兩團一起跳<a className="prose-link" href="https://www.youtube.com/watch?v=jlSodaUgEg8">〈SWEET STEP〉</a>跟<a className="prose-link" href="https://www.instagram.com/reel/DfzTZbKzmbZ/">〈Choose みー！〉</a>。</p>
-          <p>莉世也有提到自己很早就有在看蝦中，去翻了一下 X，居然還找得到她 2015 年去 SSA 看蝦中的貼文！之前就跟蝦中一起拍過〈えびチリ〉，看了她的 blog 才知道，原來跟安本也早就在節目上變熟了，關係真好。</p>
+          <p>莉世也有提到自己很早就有在看蝦中，去翻了一下 X，居然還找得到她 2015 年去 SSA 看蝦中的貼文！之前就跟蝦中一起拍過〈えびチリ〉，看了她的 blog 才知道，原來跟安本也早就在節目上變熟了，關係真好。SS 那邊大家也都說莉世很好相處，會主動跟大家變好，社交能力真的強啊。</p>
           <Photos items={[
             ["11-16-595.webp", 360, 480, "Zepp Haneda 前兩團的手燈"],
             ["11-16-598.webp", 360, 480, "散場後跟 Zepp 招牌合照的娃娃"],
