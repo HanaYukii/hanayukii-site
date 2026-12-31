@@ -26,7 +26,7 @@ export default function Ai2026() {
     <div className="space-y-4 leading-relaxed text-text-muted [&_p+p]:mt-4 [&_a]:text-primary [&_a]:underline [&_a]:underline-offset-4">
       <FadeIn>
         <p>回頭看，2026 還真是泡在 AI 裡的一年。</p>
-        <p>平常寫程式開著 Claude，下班回家開 Codex 剪影片，出門在外想問點什麼就拿手機開 ChatGPT。連去日本看演唱會，出發前查交通、散場後想用日文發個感想，到回飯店研究剛剛拍的影片可以剪哪幾段，一路都在跟 AI 聊。</p>
+        <p>平常寫程式 Claude 跟 Codex 都會用，回家再開 Codex 剪影片，出門在外想問點什麼就拿手機開 ChatGPT。連去日本看演唱會，出發前查交通、散場後想用日文發個感想，到回飯店研究剛剛拍的影片可以剪哪幾段，一路都在跟 AI 聊。</p>
         <p>前幾天看到有人推薦在 Codex 試試看這個 prompt，剛好也快年底了，就跟著試了一下。</p>
         <blockquote className="my-6 border-l-2 border-primary pl-5 text-text">整理我這一年的對話，給我一個年度回顧。</blockquote>
         <p>結果 Codex 連之前嫌字幕字體太醜、叫它不要自己在文章裡加「（笑）」都記得。換去 ChatGPT 問，居然還記得煮牛肉湯第二次加了點醬油，覺得有點偏甜。</p>
