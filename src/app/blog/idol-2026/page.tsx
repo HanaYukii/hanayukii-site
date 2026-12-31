@@ -97,9 +97,9 @@ export default function Idol2026() {
             </a>
             <figcaption className="mt-2 text-center text-sm opacity-80">含特典會和場外參與，同團一天算一次。點圖可放大。</figcaption>
           </figure>
-          <p>去年底還在想，不確定今年還能不能跑這麼多場。剛剛看了一下 Eventernote，去年 19 場，今年已經登錄了 34 場，應該還有幾場沒登到。</p>
+          <p>去年底還在想，不確定今年還能不能跑這麼多場。剛剛看了一下 Eventernote，去年登錄了 19 場，今年有 34 場。自己把特典會跟場外參與也算進來，總共跑了 34 天、36 場活動。</p>
           <Image src="/media/idol-2026/eventernote.png?v=34" alt="Eventernote 每月參戰紀錄，2026 年 34 場、2025 年 19 場" width={750} height={302} unoptimized className="mx-auto h-auto w-full max-w-lg rounded-lg" />
-          <p>今年依然看了很多星塵系的現場，不過應該也是入坑日偶以來，聽最多不同團的一年。終於初見超心宣跟果汁，也開始聽了好多 KAWAII LAB. 的歌，意外入坑了 SWEET STEADY。</p>
+          <p>今年依然看了很多星塵系的現場，不過應該也是入坑日偶以來，聽最多不同團的一年。終於初見超心宣跟果汁，也開始聽了好多 KAWAII LAB. 的歌，還入坑了 SWEET STEADY（SS）。</p>
           <p>一樣趁著年底來回顧一下今年的偶像現場！</p>
         </div>
       </FadeIn>
@@ -107,7 +107,7 @@ export default function Idol2026() {
       <FadeIn>
         <Heading id="live-0112" date="01/12">私立恵比寿中学 新春大学芸会 @ Kアリーナ横浜</Heading>
         <div className="space-y-4">
-          <p>雖然去年底有辦一系列 Road to Kアリーナ 的活動，不過印象中營運好像也沒很認真在催票。這場開在星期一，日本剛好放假，台灣倒是平日。當天看起來票房也普普通通。</p>
+          <p>雖然去年底有辦一系列 Road to Kアリーナ 的活動，不過印象中營運好像也沒很認真在催票。這場又開在三連休的最後一天，對遠征組來說也不是很友善。當天看起來票房也普普通通。</p>
           <p>加上兩個禮拜前星塵才一口氣宣布三團要解散，那陣子對營運的信心真的掉了不少。去年 SSA 一開場就覺得有來真是太好了。可能也是那場太精彩了，這次看完總覺得沒有去年那麼用心。</p>
           <p>歌單倒是蠻特別的，好多歌平常根本聽不到。不過這天唱的幾首冷門曲，剛好都不算是特別喜歡的歌。難得來這麼大的場地，還是想多聽幾首大家可以一起嗨的定番。</p>
           <p>但能聽到〈Lon de Don〉好開心！タイムカプセル的故事也很感動，希望大家真的有去埋。</p>
@@ -131,11 +131,12 @@ export default function Idol2026() {
       <FadeIn>
         <Heading id="live-0506" date="05/06">高嶺のなでしこ 巡迴最終場 @ 東京国際フォーラム ホールA</Heading>
         <div className="space-y-4">
-          <p>整體來說是場蠻好的 Live，不過這次巡迴也確實覺得營運有點不用心。各場歌單幾乎沒什麼換，本來想說至少最終場會有點不一樣，結果也沒什麼特別的。</p>
+          <p>整體來說是場蠻好的 Live，不過這次巡迴各場歌單幾乎沒什麼換，本來想說至少最終場會有點不一樣，結果也沒什麼特別的。</p>
           <p>看到一半發生大危機，手機不見了！攝可沒拍到，整個下半場都在擔心手機到底掉到哪去了。還好散場後有找到。</p>
-          <p>高貓的場真的走到哪都聽得到中文。這次也認識了不少華人圈的高貓粉絲，散場後的 off 會玩得很開心。</p>
+          <p>高貓的場真的走到哪都聽得到中文。這次也認識了不少華人圈的高貓粉絲，散場後的オフ会玩得很開心。</p>
           <p>看到りな也有來看高貓，還蠻開心的。</p>
-          <p>這天也公布了四週年公演要在 Zepp 辦。去年三週年還在幕張，今年又回到 Zepp，心情還是有點複雜。想想當初差不多同一時間在 TikTok 爆紅的高貓跟 FZ，後來兩團的發展差了這麼多，總覺得高貓這幾年錯過了不少機會。這個講起來又是一大段故事了。看營運好像也沒什麼想往上衝的意思，自己追起來就越來越沒動力了。這也是後來決定淡坑的主要原因之一。當然，高貓還是很可愛！現在還是天天看可愛的すう跟惠里沙。</p>
+          <p>這天也公布了四週年公演要在 Zepp 辦。去年三週年還在幕張，今年又回到 Zepp，心情還是有點複雜。想想當初差不多同一時間在 TikTok 爆紅的高貓跟 FZ，後來兩團的發展差了這麼多，總覺得高貓這幾年錯過了不少機會。一直看不到營運有什麼往上衝的打算，自己追起來也越來越沒動力，這也是後來決定淡坑的主要原因之一。</p>
+          <p>當然，高貓還是很可愛！現在還是天天看可愛的すう跟惠里沙。</p>
           <Photos items={[
             ["05-06-106.webp", 960, 1280, "東京國際論壇場內的應援扇"],
             ["05-06-114.webp", 960, 1280, "すう的團扇跟會場旗幟"],
@@ -215,7 +216,7 @@ export default function Idol2026() {
           <p>六月在東京等到安可才看到莉子，到了立川，終於能從頭到尾看八個人一起唱跳，光是這件事就蠻感動的。</p>
           <p>最終場那天，〈えびチリ、はじめました〉本篇才唱過，安可上來居然又唱了一次。</p>
           <p>最感動的還是えま跟ゆな向陪了她們快四年的<a className="prose-link" href="https://www.youtube.com/watch?v=1whlhFZ27Ag&amp;t=279s">ハニーオレンジ和ミルクティー色道別的那段</a>。ゆな講著講著就哭了，後面居然還接〈なないろ〉，真的太催淚了。</p>
-          <p>最後用〈スターダストライト〉收尾。年初看完 Kアリーナ 還有點意猶未盡，追完春巡又有新歌可以聽，總算開始期待接下來的蝦中了。</p>
+          <p>最後用〈スターダストライト〉收尾。年初 Kアリーナ 看完有點失望，春巡跟新歌總算感覺有往比較好的方向走了。</p>
           <p>這趟春巡蠻多場完售，連立川追加最終場也壓線賣完。這一年星塵發生了好多事，還是很想看蝦中繼續往更大的地方挑戰。</p>
           <Photos items={[
             ["06-06-226.webp", 1280, 960, "東京場，大家的團扇排在一起"],
@@ -243,7 +244,7 @@ export default function Idol2026() {
         <Heading id="live-0728" date="07/28">塩川莉世生誕祭 @ SGCホール有明</Heading>
         <div className="space-y-4">
           <p>其實是看了<a className="prose-link" href="https://www.youtube.com/watch?v=vLNtbTN79_Q">這場生誕祭</a>才喜歡上莉世的。莉世現場唱歌好強，那天的衣服也超好看。</p>
-          <p>後來順便去查了莉世以前的經歷，才覺得這場的副標題「a continuation of a dream」真的有洋蔥。繞了一大圈，現在有了新的團，又多了這麼多喜歡她的人，還能在這麼大的場地辦自己的生誕祭。</p>
+          <p>後來去補了莉世以前在転校少女*的故事，她從創團就在，也是團裡的人氣成員，一路扛了七年到解散。才覺得這場的副標題「a continuation of a dream」真的有洋蔥。</p>
           <p>後來重聽了莉世這場 cover 的〈完璧主義で☆〉，越聽越喜歡。莉世跟あゆちゃん一起唱的〈beautifulさ〉也很喜歡，可惜現在沒辦法重溫那天的版本了。</p>
           <p>最後用 <a className="prose-link" href="https://x.com/SWEET_STEADY/status/2085312778701877444">acoustic 版的〈ファンファーレ〉</a>收尾，這個版本真的極神，滿滿都是莉世的感情。很喜歡歌詞裡用喜悅的色彩重畫未來的地圖，讓記憶裡那些沉重的往事漸漸模糊的那段。再接到副歌那句「奏響革命之聲」，根本就是莉世一路走來的完美寫照。</p>
           <Photos items={[
@@ -298,13 +299,15 @@ export default function Idol2026() {
             ["08-01-337.webp", 1280, 960, "第二天傍晚從場外看台場的天空"],
             ["08-01-343.webp", 1280, 960, "第二天晚上亮起來的 TIF 招牌"],
           ]} />
+          <h3 className="pt-4 text-xl font-bold text-warm">DAY 3｜場外組</h3>
+          <p>這天剛好有早起，又跑去台場當場外組看了高貓。</p>
         </div>
       </FadeIn>
 
       <FadeIn>
         <Heading id="live-0802" date="08/02">SWEET STEADY〈SWEET STEP〉リリイベ @ セブンパーク アリオ柏</Heading>
         <div className="space-y-4">
-          <p>這天剛好有早起，又跑去台場當場外組看了高貓，下午就去柏參加 SS 的特典會了。第一次在リリイベ拍チェキ，居然是跟才認識沒多久的おゆい。</p>
+          <p>下午就從台場跑去柏參加 SS 的特典會。第一次在リリイベ拍チェキ，居然是跟才認識沒多久的おゆい。</p>
           <p>排隊的時候看大家都好會聊天、好會擺姿勢。其實拍チェキ的時間很短，也聊不了幾句。才跟おゆい說是從臺灣來的粉絲，她就把情緒價值給好給滿，對應好強。</p>
           <p>おゆい本人真的超可愛。</p>
           <Photos items={[
@@ -330,7 +333,7 @@ export default function Idol2026() {
         <div className="space-y-4">
           <p>第三年來山中湖遠足了。每年來都覺得，<a className="prose-link" href="https://www.youtube.com/watch?v=93NffbiGOGk">FAMIEN</a> 果然還是最能代表蝦中的招牌場，也是一年裡最好玩的一場。</p>
           <p>第一天天氣超好，位置剛好在中間走道第一排，離小舞台也超近。還跟同伴一起被轉播鏡頭拍了個大特寫。這次的新歌〈スーパーブルー〉好喜歡！現場還公布了跟太鼓的合作，可惜明年的大學藝會剛好撞到過年。</p>
-          <p>聽到ゆな要第一次主演電影《つりこまち》，真的好替她開心！後來也去看了，雖然看到的評價幾乎都在說是大爛片，不過能在大銀幕上看到ゆな當主角，還是蠻開心的。希望以後還能接到像《戀愛裁判》那種等級的好邀約。</p>
+          <p>聽到ゆな要第一次主演電影《つりこまち》，真的好替她開心！後來也去看了，雖然電影本身有點一言難盡，不過能在大銀幕上看到ゆな當主角，還是蠻開心的。希望以後還能接到像《戀愛裁判》那種等級的好邀約。</p>
           <p>散場沿著山中湖走了半小時回飯店，滿天的星星。一路上還拍到了超美的夢幻湖景。</p>
           <Photos items={[
             ["08-08-437.webp", 960, 1280, "跟同伴在 FAMIEN 延伸舞台前拍的四支手燈和悠菜團扇"],
@@ -416,10 +419,10 @@ export default function Idol2026() {
       <FadeIn>
         <Heading id="live-1116" date="11/16">私立恵比寿中学 × SWEET STEADY @ Zepp Haneda</Heading>
         <div className="space-y-4">
-          <p>蝦中跟 SS 的對邦，對我來說真的是夢幻共演！可惜蝦中這天只有六個人，えま也沒辦法唱歌。今年下半年大家輪流身體不舒服，想看八個人到齊還真難。</p>
+          <p>蝦中跟 SS 的對邦，對我來說真的是夢幻共演！可惜蝦中這天只有六個人，印象中えま也沒辦法唱歌。今年下半年大家輪流身體不舒服，想看八個人到齊還真難。</p>
           <p>上個月一看到公布的陣容，就覺得這下只好再加一趟行程了。兩邊整團都好喜歡，看誰都覺得好可愛。難得還能同時穿兩團的衣服，SS 制服配 FAMIEN 球衣，還蠻有趣的。</p>
           <p>〈仮契約のシンデレラ〉開頭那段，ゆな一人分飾兩角，超可愛。SS 唱了<a className="prose-link" href="https://x.com/SWEET_STEADY/status/2122311105079103925">〈ラブリースマイリーベイビー〉</a>，蝦中唱了<a className="prose-link" href="https://www.instagram.com/reel/Dfzc26hT_tJ/">〈Call me,Tell me〉</a>。後來還看到兩團一起跳<a className="prose-link" href="https://www.youtube.com/watch?v=jlSodaUgEg8">〈SWEET STEP〉</a>跟<a className="prose-link" href="https://www.instagram.com/reel/DfzTZbKzmbZ/">〈Choose みー！〉</a>。</p>
-          <p>莉世也有提到自己很早就有在看蝦中，去翻了一下 X，居然還找得到她 2015 年去 SSA 看蝦中的貼文！之前也跟安本合作過，現在又換成兩團一起辦對邦，這樣的緣分真的好棒。</p>
+          <p>莉世也有提到自己很早就有在看蝦中，去翻了一下 X，居然還找得到她 2015 年去 SSA 看蝦中的貼文！之前也跟安本合作過，關係真好。</p>
           <Photos items={[
             ["11-16-595.webp", 360, 480, "Zepp Haneda 前兩團的手燈"],
             ["11-16-598.webp", 360, 480, "散場後跟 Zepp 招牌合照的娃娃"],
@@ -431,7 +434,7 @@ export default function Idol2026() {
         <Heading id="live-1117" date="11/17">私立恵比寿中学 × カネヨリマサル @ Zepp Haneda</Heading>
         <div className="space-y-4">
           <p>放課後ロッケンロール第二天也來了，這天跟蝦中對邦的是カネヨリマサル。前一天跟 SS 對邦，感覺兩邊的粉絲人數蠻接近的，這天就明顯比較像蝦中的主場。平常幾乎都在看偶像，難得有機會看樂團的現場。</p>
-          <p>主唱ちとせみな就是幫蝦中寫〈スーパーブルー〉的詞曲作者。很喜歡她的聲線，很特別又很好聽，短髮造型也好好看。這天還聽到了<a className="prose-link" href="https://www.youtube.com/watch?v=BHxMouiSh3w">〈スーパーブルー〉self cover 版</a>的初披露，後來也公布了發行消息。想想她們從在地組團開始，幾個人一起玩了這麼多年，一路走到現在，這樣的故事也蠻讓人喜歡的。</p>
+          <p>主唱ちとせみな就是幫蝦中寫〈スーパーブルー〉的詞曲作者。很喜歡她的聲線，很特別又很好聽，短髮造型也好好看。這天還聽到了<a className="prose-link" href="https://www.youtube.com/watch?v=BHxMouiSh3w">〈スーパーブルー〉self cover 版</a>的初披露，後來也公布了發行消息。這種地方樂團一起玩了這麼多年、慢慢發展上來，也是不錯的故事。</p>
           <Photos items={[
             ["11-17-625.webp", 1280, 960, "11 月 17 日散場時的 Zepp Haneda 招牌"],
           ]} />
@@ -440,9 +443,10 @@ export default function Idol2026() {
 
       <FadeIn>
         <div id="ebichu-attendance" className="mt-10 scroll-mt-20">
-          <h3 className="mb-3 text-xl font-bold text-warm">2026 蝦中出席紀錄</h3>
-          <p>整理了一下才發現，今年居然解鎖了三次八人全程出演的稀有場景。</p>
-          <Attendance title="現場出席狀況（節選）" labels={["日期","場次","出場狀況"]} rows={[
+          <p>整理了一下才發現，今年看了 12 次蝦中，八個人從頭到尾一起演出的就只有年初的 Kアリーナ 跟春巡立川兩天。沒想到八人到齊也變成今年的稀有場景了。</p>
+          <details className="mt-4">
+            <summary className="cursor-pointer py-2 text-lg font-bold text-warm">2026 蝦中出席紀錄與官方公告</summary>
+            <Attendance title="全年部分場次（含沒去的場次）" labels={["日期","場次","出場狀況"]} rows={[
             ["1/12", "新春大学芸会 Kアリーナ", <>✅ 八人全程出演</>],
             ["4/18～5/23", "春巡前六場、えびukka", <><span className="whitespace-nowrap">🩵 莉子</span>缺席</>],
             ["6/6、7", "春巡東京", <><span className="whitespace-nowrap">🩵 莉子</span>只參加安可</>],
@@ -456,7 +460,7 @@ export default function Idol2026() {
             ["10/11", "SOUND OF EBICHU 橫濱", <>✅ 八人全程出演</>],
             ["11/8", "SOUND OF EBICHU 神戶", <><span className="whitespace-nowrap">🩵 莉子</span>缺席</>],
             ["11/16、17", "放課後 × SS、カネヨリマサル", <><span className="whitespace-nowrap">🩵 莉子</span>、<span className="whitespace-nowrap">❤️ 心菜</span>兩天都缺席</>],
-            ["12/26", "トンチキ☆クリスマス！", <>預定五人出演，<span className="whitespace-nowrap">🩵 莉子</span>、<span className="whitespace-nowrap">💚 柚乃</span>、<span className="whitespace-nowrap">🧡 えま</span>缺席</>],
+            ["12/26", "トンチキ☆クリスマス！", <>五人出演，<span className="whitespace-nowrap">🩵 莉子</span>、<span className="whitespace-nowrap">💚 柚乃</span>、<span className="whitespace-nowrap">🧡 えま</span>缺席</>],
           ]} />
           <Attendance title="成員狀況（點日期看官方公告）" labels={["月份","成員","公告日期與狀況"]} rows={[
             ["4 月", "🩵 中山莉子", <><a className="prose-link whitespace-nowrap" href="https://x.com/ebichu_staff/status/2043129528361668991">4/12</a> 起陸續缺席，<a className="prose-link whitespace-nowrap" href="https://www.shiritsuebichu.jp/news/15939/">5/8</a> 宣布休養，<a className="prose-link whitespace-nowrap" href="https://www.shiritsuebichu.jp/news/15989/">6/5</a> 宣布逐步復出</>],
@@ -469,13 +473,14 @@ export default function Idol2026() {
             ["12 月", "💚 小久保柚乃", <><a className="prose-link whitespace-nowrap" href="https://www.shiritsuebichu.jp/news/16347/">12/22</a> 確診流感</>],
             ["12 月", "🧡 桜井えま", <><a className="prose-link whitespace-nowrap" href="https://www.shiritsuebichu.jp/news/16350/">12/23</a> 確診流感</>],
           ]} />
+          </details>
         </div>
       </FadeIn>
 
       <FadeIn>
         <Heading id="live-1203" date="12/03">SWEET STEADY 冬巡 Snow Sparkle 大阪場 @ フェニーチェ堺 大ホール</Heading>
         <div className="space-y-4">
-          <p>今年第二次衝東名阪了！五月是從東京一路往大阪跑，這次剛好反過來，從大阪開始，再去名古屋、東京。</p>
+          <p>今年第二次衝東名阪了！不過這次是從大阪開始。</p>
           <p>冬天的場真的蠻好玩的！〈Snow Sparkle〉也是一首超美的冬季曲。舞台就以歌詞裡的水晶球為主題，這次的冬衣裝也超可愛！</p>
           <p>大阪場可以拍〈ちょーだいHAPPY！〉，回來也剪了幾支可愛的 Shorts。攝可是好文化。</p>
           <p>後來為了搞清楚那聲「いっせーの！」到底是誰喊的，還跑回去翻歌割。</p>
@@ -562,7 +567,7 @@ export default function Idol2026() {
       <FadeIn>
         <Heading id="year-end">寫在年底</Heading>
         <div className="space-y-4">
-          <p>算了一下，今年看最多次的還是蝦中，七月才初見的 SS 居然只差一次！</p>
+          <p>今年看最多次的還是蝦中。七月去代代木的時候 KAWAII LAB. 的歌還沒聽過幾首，年底算了一下，SS 居然只差蝦中一次！</p>
           <div className="overflow-hidden rounded-xl border border-border/50">
             <table className="w-full table-fixed text-center text-sm tabular-nums">
               <caption className="sr-only">兩年回顧中今年最常看的三團，按參加活動的天數統計</caption>
