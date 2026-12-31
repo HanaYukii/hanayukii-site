@@ -61,6 +61,17 @@ export default function Ai2026() {
           <figcaption className="mt-2 text-sm">這場點城的時候只有兩個人在挖金。點圖可以看練功房的公開版。</figcaption>
         </figure>
         <p>以前想到這種小工具，光想到還要自己刻前端就有點懶。現在可以先叫 AI 做一版，自己用個幾天再慢慢改。之前想排高嶺のなでしこ最喜歡的十首歌，也順手做了個排序器。當然有些東西做完就沒再打開過，GitHub 上倒是多了不少 repo。</p>
+        <p>今年也做了兩個學日文的網站。先做了練 JLPT 的 <a href="/blog/jabiko-jlpt-app">Jabiko</a>，後來又做了給零基礎的 <a href="/blog/sorachi-dev-notes">SoraChi</a>，有了前一次的經驗，做起來順了很多。</p>
+        <div className="my-7 grid items-start gap-5 sm:grid-cols-2">
+          <figure>
+            <a href="/blog/jabiko-jlpt-app"><Image src="/images/jabiko-home.png" width={3072} height={1906} alt="Jabiko JLPT 自習室首頁" className="h-auto w-full rounded-lg border border-border" /></a>
+            <figcaption className="mt-2 text-sm">Jabiko，練 JLPT 用</figcaption>
+          </figure>
+          <figure>
+            <a href="/blog/sorachi-dev-notes"><Image src="/images/sorachi/home-compact-20261018.jpg" width={1280} height={684} alt="SoraChi 首頁與雲朵角色" className="h-auto w-full rounded-lg border border-border" /></a>
+            <figcaption className="mt-2 text-sm">SoraChi，從五十音開始</figcaption>
+          </figure>
+        </div>
       </FadeIn>
       <FadeIn>
         <Heading id="video">剪影片、做字幕</Heading>
