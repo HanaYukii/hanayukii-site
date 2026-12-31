@@ -98,7 +98,7 @@ const projects: Record<Lang, Project[]> = {
 };
 
 const background = [
-  { period: "2025 –", role: "技術研發 / R&D", place: "AI Startup (under NDA)" },
+  { period: "2026 –", role: "技術研發 / R&D", place: "AI Startup (under NDA)" },
   { period: "2022 – 2025", role: "Software Engineer", place: "Google · Cloud" },
   { period: "2016 – 2022", role: "B.S. + M.S. CS", place: "NCTU / NYCU" },
 ];
