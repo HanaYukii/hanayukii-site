@@ -25,18 +25,18 @@ export default function Ai2026() {
     <FadeIn><ArticleHeader href={href} /></FadeIn>
     <div className="space-y-4 leading-relaxed text-text-muted [&_p+p]:mt-4 [&_a]:text-primary [&_a]:underline [&_a]:underline-offset-4">
       <FadeIn>
-        <p>回頭看，2026 還真是泡在 AI 裡的一年。公司之前也用過 Cursor，現在工作上主要用 Claude，自己這邊 Codex 跟 Claude 兩個每月 200 美元的方案也都常駐了。</p>
+        <p>回頭看，2026 還真是泡在 AI 裡的一年。</p>
         <p>平常寫程式開著 Claude，下班回家開 Codex 剪影片，出門在外想問點什麼就拿手機開 ChatGPT。連去日本看演唱會，出發前查交通、散場後想用日文發個感想，到回飯店研究剛剛拍的影片可以剪哪幾段，一路都在跟 AI 聊。</p>
         <p>前幾天看到有人推薦在 Codex 試試看這個 prompt，剛好也快年底了，就跟著試了一下。</p>
         <blockquote className="my-6 border-l-2 border-primary pl-5 text-text">整理我這一年的對話，給我一個年度回顧。</blockquote>
         <p>結果 Codex 連之前嫌字幕字體太醜、叫它不要自己在文章裡加「（笑）」都記得。換去 ChatGPT 問，居然還記得煮牛肉湯第二次加了點醬油，覺得有點偏甜。</p>
         <p>看完兩篇其實都有點感動，感覺就像有個人看著你工作了一整年。</p>
-        <p>不過光看這兩篇，大概會以為今年花最多時間在做字幕跟打世紀帝國。花最多時間一起工作的 Claude，除了技術問題以外，倒是很少跟它聊天。</p>
+        <p>不過光看這兩篇，大概會以為今年花最多時間在做字幕跟打世紀帝國。花最多時間一起寫程式的 Claude，除了技術問題以外，倒是很少跟它聊天。</p>
       </FadeIn>
       <FadeIn>
         <Heading id="work">工作</Heading>
         <p>今年換了工作，跑去一家做晶片設計自動化（EDA）的新創。之前寫過一篇<a href="/blog/leaving-google">離開 Google 半年後的轉職紀錄</a>，最近回頭看，當時希望能多做點演算法跟底層相關的東西，這點倒是很符合期待。</p>
-        <p>工作上大量用 Claude 寫程式，自己還是會花不少時間看 C++。像是某個物件的生命週期到底從哪裡開始，或是把一段程式的 memory order 放寬會發生什麼事。九月也把一些常用的例子整理成<a href="/blog/cpp-atomic-relaxed">文章</a>放在這邊。</p>
+        <p>工作上大量用 AI 寫程式，自己還是會花不少時間看 C++。像是某個物件的生命週期到底從哪裡開始，或是把一段程式的 memory order 放寬會發生什麼事。九月也把一些常用的例子整理成<a href="/blog/cpp-atomic-relaxed">文章</a>放在這邊。</p>
         <p>前幾年看到 AI 又解出了哪一題 Codeforces，還會想點進去看看這題大概什麼難度、換自己要寫多久。最近在看的已經是 AI 又證明了什麼數學問題，還要先搞懂原本的問題在問什麼。</p>
         <p>競程打了這麼多年，自己有一定的程度，更能看出 AI 現在做到的事有多誇張。</p>
         <p>花了這麼多年練寫程式，看到這個進步速度，說完全不焦慮好像也騙人。不過每次有新模型出來，自己也是很想趕快拿手上的東西試試看的那個。</p>
