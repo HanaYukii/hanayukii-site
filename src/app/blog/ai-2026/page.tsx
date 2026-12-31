@@ -10,6 +10,9 @@ const href = "/blog/ai-2026";
 export const metadata: Metadata = articleMetadata(href, {
   title: "2026，跟 AI 的年度回顧 | 花雪 HanaYukii",
   description: "把同一句 prompt 丟給 ChatGPT 跟 Codex，結果兩邊記得的事情差蠻多的。順便翻了一下今年的對話跟 Git 紀錄。",
+  openGraph: {
+    images: [{ url: "/images/ai-2026/snow.jpg", width: 1440, height: 810, alt: "Snow Sparkle 歌割影片畫面" }],
+  },
 });
 
 function Heading({ id, children }: { id: string; children: React.ReactNode }) {
