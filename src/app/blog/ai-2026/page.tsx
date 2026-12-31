@@ -35,7 +35,7 @@ export default function Ai2026() {
       </FadeIn>
       <FadeIn>
         <Heading id="work">工作</Heading>
-        <p>之前寫過一篇<a href="/blog/leaving-google">離開 Google 半年後的轉職紀錄</a>，最近回頭看，當時希望能多做點演算法跟底層相關的東西，這點倒是很符合期待。</p>
+        <p>今年換了工作。之前寫過一篇<a href="/blog/leaving-google">離開 Google 半年後的轉職紀錄</a>，最近回頭看，當時希望能多做點演算法跟底層相關的東西，這點倒是很符合期待。</p>
         <p>工作上大量用 AI 寫程式，自己還是會花不少時間看 C++。像是某個物件的生命週期到底從哪裡開始，或是把一段程式的 memory order 放寬會發生什麼事。九月也把一些常用的例子整理成<a href="/blog/cpp-atomic-relaxed">文章</a>放在這邊。</p>
         <p>前幾年看到 AI 又解出了哪一題 Codeforces，還會想點進去看看這題大概什麼難度、換自己要寫多久。最近在看的已經是 AI 又證明了什麼數學問題，還要先搞懂原本的問題在問什麼。</p>
         <p>競程打了這麼多年，自己有一定的程度，更能看出 AI 現在做到的事有多誇張。</p>

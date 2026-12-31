@@ -69,8 +69,8 @@ export default function CodexCallClaude() {
         <FadeIn>
           <Heading id="skill">常用就包成 skill</Heading>
           <p>
-            現成的 <a href="https://github.com/HanaYukii/hanayukii-site/tree/master/codex-skills/delegate-to-claude" className="prose-link">delegate-to-claude</a>
-            包含 Python wrapper。將整個資料夾放到 <code>$HOME/.agents/skills/delegate-to-claude</code>，
+            現成的 <a href="/downloads/delegate-to-claude.zip" className="prose-link">delegate-to-claude</a>
+            （zip）包含 Python wrapper。解壓縮後，將整個資料夾放到 <code>$HOME/.agents/skills/delegate-to-claude</code>，
             保留 <code>SKILL.md</code> 與 <code>scripts</code>；需要本機 Python 3 和 Claude Code CLI。
           </p>
           <p>
